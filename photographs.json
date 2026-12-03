@@ -44651,6 +44651,60 @@
           "height": 1000
         }
       }
+    },
+    {
+      "id": "rolex-126505-0001-exquisite-00930598-caseback",
+      "brand": "ROLEX",
+      "references": [
+        "126505-0001",
+        "M126505-0001"
+      ],
+      "representativeFor": [],
+      "variant": "126505-0001 — bright black and Sundust, Everose Oyster",
+      "category": "caseback",
+      "title": "126505-0001 — solid caseback",
+      "caption": "Solid brushed caseback with toothed perimeter and crown and pushers visible. The case is closed and movement is hidden.",
+      "image": "https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-049-solid.jpg?v=1795809353&width=1400",
+      "source": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137",
+      "credit": "Exquisite Timepieces — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer page and rendered photograph inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Same exact dealer specimen as the published front view. Actual pixels inspected. Solid brushed caseback with toothed perimeter and crown and pushers visible. The case is closed and movement is hidden. Rolex documents Everose Oyster for this variant. Scope is limited to the photographed external component."
+      }
+    },
+    {
+      "id": "rolex-126505-0001-exquisite-00930598-braceletClasp",
+      "brand": "ROLEX",
+      "references": [
+        "126505-0001",
+        "M126505-0001"
+      ],
+      "representativeFor": [],
+      "variant": "126505-0001 — bright black and Sundust, Everose Oyster",
+      "category": "braceletClasp",
+      "title": "126505-0001 — open Oyster clasp",
+      "caption": "Open Oyster clasp shows the folding blades, Rolex signature and adjacent bracelet links. No clasp code transcribed.",
+      "image": "https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-048-open_clasp.jpg?v=1795809353&width=1400",
+      "source": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137",
+      "credit": "Exquisite Timepieces — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer page and rendered photograph inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Same exact dealer specimen as the published front view. Actual pixels inspected. Open Oyster clasp shows the folding blades, Rolex signature and adjacent bracelet links. No clasp code transcribed. Rolex documents Everose Oyster for this variant. Scope is limited to the photographed external component."
+      }
     }
   ]
 }
