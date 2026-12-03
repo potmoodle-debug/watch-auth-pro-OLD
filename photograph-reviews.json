@@ -2,6 +2,58 @@
   "version": 1,
   "identifierReviews": [
     {
+      "brand": "ROLEX",
+      "reference": "126505-0001",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Verified front photograph. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-041-front.jpg?v=1795809353&width=1000",
+          "finding": "verified exact-variant specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Actual pixels inspected. Solid brushed caseback with toothed perimeter and crown and pushers visible. The case is closed and movement is hidden. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-049-solid.jpg?v=1795809353&width=1400",
+          "finding": "verified exact-variant specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Actual pixels inspected. Open Oyster clasp shows the folding blades, Rolex signature and adjacent bracelet links. No clasp code transcribed. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-048-open_clasp.jpg?v=1795809353&width=1400",
+          "finding": "verified exact-variant specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Rolex confirms calibre 4131 for the exact M126505-0001 retail variant. The examined dealer gallery shows a solid closed caseback. The candidate teardown search also returned replica material. No genuine opened specimen photograph tied to this exact variant was verified. Retain the empty Movement category. https://assets.rolex.com/api/brochure/en-us/cosmograph-daytona/m126505-0001.pdf#page=9",
+          "finding": "No verified photograph tied to this exact variant"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "M126505-0001",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Verified front photograph. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-041-front.jpg?v=1795809353&width=1000",
+          "finding": "verified exact-variant specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Actual pixels inspected. Solid brushed caseback with toothed perimeter and crown and pushers visible. The case is closed and movement is hidden. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-049-solid.jpg?v=1795809353&width=1400",
+          "finding": "verified exact-variant specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Actual pixels inspected. Open Oyster clasp shows the folding blades, Rolex signature and adjacent bracelet links. No clasp code transcribed. https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-048-open_clasp.jpg?v=1795809353&width=1400",
+          "finding": "verified exact-variant specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137 — Rolex confirms calibre 4131 for the exact M126505-0001 retail variant. The examined dealer gallery shows a solid closed caseback. The candidate teardown search also returned replica material. No genuine opened specimen photograph tied to this exact variant was verified. Retain the empty Movement category. https://assets.rolex.com/api/brochure/en-us/cosmograph-daytona/m126505-0001.pdf#page=9",
+          "finding": "No verified photograph tied to this exact variant"
+        }
+      }
+    },
+    {
       "brand": "BREITLING",
       "reference": "A13320",
       "categories": {
