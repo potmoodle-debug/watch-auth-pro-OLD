@@ -44620,6 +44620,37 @@
           "height": 2530
         }
       }
+    },
+    {
+      "id": "rolex-126505-0001-exquisite-00930598-front",
+      "brand": "ROLEX",
+      "references": [
+        "126505-0001",
+        "M126505-0001"
+      ],
+      "representativeFor": [],
+      "variant": "126505-0001 — bright black and Sundust, Everose Oyster",
+      "category": "front",
+      "title": "126505-0001 — black and Sundust Daytona",
+      "caption": "Exquisite Timepieces specimen with warranty card dated August 2026. Front view shows the black dial, Sundust counters and Everose tachymeter bezel.",
+      "image": "https://www.exquisitetimepieces.com/cdn/shop/files/rolex-daytona-126505-0001-40mm-black-dial-oyster-bracelet-rose-gold-00930598-041-front.jpg?v=1795809353&width=1000",
+      "source": "https://www.exquisitetimepieces.com/collections/shop-all-pre-owned-watches/products/rolex-126505-0001-cosmograph-daytona-210009n45137",
+      "credit": "Exquisite Timepieces — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer page and rendered photograph inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Browser decoded 1000 by 1000 pixels. The dealer states that images show the exact pre-owned 126505-0001 specimen, with warranty card dated August 2026. Visually checked black dial, contrasting Sundust registers, Everose tachymeter bezel, screw-down pushers and Oyster links against Rolex variant specifications. Accept as Front only. The image does not show the movement, caseback or clasp. Catalogue integration and deployed gallery checks remain pending.",
+        "imageDimensions": {
+          "width": 1000,
+          "height": 1000
+        }
+      }
     }
   ]
 }
