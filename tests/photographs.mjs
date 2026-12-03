@@ -243,7 +243,9 @@ test('paired physical case stamps retain representative labels and strict suffix
  }
  assert.ok(forRef('79010S').some(p=>p.category==='movement'));
  assert.ok(forRef('79010S',{externalOnly:true}).every(p=>p.category!=='movement'));
- for(const ref of ['25600T','79012','25807K','MT5402','79360N-0013','M79360N-0013'])assert.equal(forRef(ref).length,0,ref+' unresolved or pending');
+ for(const ref of ['25600T','79012','25807K','MT5402'])assert.equal(forRef(ref).length,0,ref+' unresolved or pending');
+ for(const ref of ['79360N-0013','M79360N-0013'])assert.deepEqual(forRef(ref).map(p=>p.category).sort(),['braceletClasp','caseback','front']);
+ for(const ref of ['79360N','79360N-0012','79360N-0014'])assert.ok(forRef(ref).every(p=>!p.id.startsWith('tudor-79360n-0013-komehyo-')));
  assert.ok(forRef('25610T').every(p=>!forRef('25600TN').some(q=>p.id===q.id)));
  assert.ok(forRef('25807KN').every(p=>!forRef('25707KN').some(q=>p.id===q.id)));
  assert.equal(forRef('79733N-0005').length,0);
