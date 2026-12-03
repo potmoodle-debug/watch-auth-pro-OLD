@@ -44705,6 +44705,99 @@
         "loadedAt": "2026-12-03",
         "evidence": "Same exact dealer specimen as the published front view. Actual pixels inspected. Open Oyster clasp shows the folding blades, Rolex signature and adjacent bracelet links. No clasp code transcribed. Rolex documents Everose Oyster for this variant. Scope is limited to the photographed external component."
       }
+    },
+    {
+      "id": "tudor-79360n-0013-komehyo-6844331-front",
+      "brand": "TUDOR",
+      "references": [
+        "79360N-0013",
+        "M79360N-0013"
+      ],
+      "representativeFor": [],
+      "variant": "79360N-0013 — black dial, silver registers and five-link steel bracelet",
+      "category": "front",
+      "title": "79360N-0013 — black dial and silver registers",
+      "caption": "Black dial, silver registers, date at six, black tachymeter bezel and five-link bracelet visible. Komehyo reports this used specimen was overhauled and refinished.",
+      "image": "https://img.komehyo.jp/contents/images/goods/75e/2300006844331_1_b.jpg",
+      "source": "https://komehyo.jp/product/230-000-684-4331/",
+      "credit": "Komehyo — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer listing and rendered photographs inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Visually verified three original Komehyo views for specimen 230-000-684-4331. This used specimen was reported overhauled and refinished. The retail suffix is seller documented; visible case marking reads 79360. Movement remains hidden. Black dial, silver registers, date at six, black tachymeter bezel and five-link bracelet visible.",
+        "imageDimensions": {
+          "width": 1280,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "tudor-79360n-0013-komehyo-6844331-caseback",
+      "brand": "TUDOR",
+      "references": [
+        "79360N-0013",
+        "M79360N-0013"
+      ],
+      "representativeFor": [],
+      "variant": "79360N-0013 — black dial, silver registers and five-link steel bracelet",
+      "category": "caseback",
+      "title": "79360N-0013 — solid engraved caseback",
+      "caption": "Solid engraved caseback, toothed perimeter and 79360 case marking visible. Serial area is masked by the source. Komehyo reports this used specimen was overhauled and refinished.",
+      "image": "https://img.komehyo.jp/contents/images/goods/bdb/2300006844331_5_b.jpg",
+      "source": "https://komehyo.jp/product/230-000-684-4331/",
+      "credit": "Komehyo — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer listing and rendered photographs inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Visually verified three original Komehyo views for specimen 230-000-684-4331. This used specimen was reported overhauled and refinished. The retail suffix is seller documented; visible case marking reads 79360. Movement remains hidden. Solid engraved caseback, toothed perimeter and 79360 case marking visible. Serial area is masked by the source.",
+        "imageDimensions": {
+          "width": 1280,
+          "height": 1280
+        }
+      }
+    },
+    {
+      "id": "tudor-79360n-0013-komehyo-6844331-braceletClasp",
+      "brand": "TUDOR",
+      "references": [
+        "79360N-0013",
+        "M79360N-0013"
+      ],
+      "representativeFor": [],
+      "variant": "79360N-0013 — black dial, silver registers and five-link steel bracelet",
+      "category": "braceletClasp",
+      "title": "79360N-0013 — open clasp and five-link bracelet",
+      "caption": "Open folding clasp and five-link bracelet visible. Clasp markings and adjustment mechanism are not independently transcribed. Komehyo reports this used specimen was overhauled and refinished.",
+      "image": "https://img.komehyo.jp/contents/images/goods/1e9/2300006844331_6_b.jpg",
+      "source": "https://komehyo.jp/product/230-000-684-4331/",
+      "credit": "Komehyo — original specimen photography",
+      "mediaKind": "photograph",
+      "origin": "Original dealer listing and rendered photographs inspected 3 December 2026",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-03",
+        "loadedAt": "2026-12-03",
+        "evidence": "Visually verified three original Komehyo views for specimen 230-000-684-4331. This used specimen was reported overhauled and refinished. The retail suffix is seller documented; visible case marking reads 79360. Movement remains hidden. Open folding clasp and five-link bracelet visible. Clasp markings and adjustment mechanism are not independently transcribed.",
+        "imageDimensions": {
+          "width": 1280,
+          "height": 1280
+        }
+      }
     }
   ]
 }
