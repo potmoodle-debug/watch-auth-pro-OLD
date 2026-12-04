@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "116509H",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Dark dial, three registers, tachymeter bezel and Oyster links visible. Dial material is unverified. Scope is limited to this photographed exterior. The case remains closed.",
+          "finding": "verified exact auction specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Use only for the auction-documented 116509H specimen. Keep its dial distinct from the Phillips rubellite specimen. The catalogue documents calibre 4130, and all gallery views show the case closed. Keep Movement empty pending an exact opened specimen.",
+          "finding": "No opened movement photograph in the inspected auction gallery"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Closed solid caseback with brushed centre and toothed rim visible. Scope is limited to this photographed exterior. The case remains closed.",
+          "finding": "verified exact auction specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Oyster links and closed outer clasp with crown emblem visible. Interior, clasp code and Easylink mechanism are unverified visually. Scope is limited to this photographed exterior. The case remains closed.",
+          "finding": "verified exact auction specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "124270-0001",
       "categories": {
         "front": {

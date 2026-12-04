@@ -44902,6 +44902,84 @@
         "loadedAt": "2026-12-03",
         "evidence": "Active exact 2021 steel Oyster specimen, reached from the old listing redirect. Four dealer 360 gallery stills visually inspected. Solid caseback is obscured by stand; no movement view. Oblique steel Oyster bracelet and outer clasp profile visible; clasp interior and markings remain unverified. Scope is limited to the documented retail suffix and photographed specimen."
       }
+    },
+    {
+      "id": "rolex-116509h-kaplans-1443462-front",
+      "brand": "ROLEX",
+      "references": [
+        "116509H"
+      ],
+      "representativeFor": [],
+      "variant": "116509H — circa 2017 white gold Daytona on Oysterlock",
+      "category": "front",
+      "title": "Daytona dial and bezel",
+      "caption": "Dark dial, three registers, tachymeter bezel and Oyster links visible. Dial material is unverified.",
+      "image": "https://kaplansimages.azureedge.net/en/varubild/lo-res/1443462/0",
+      "source": "https://www.kaplans.se/en/auktioner/3405/vara/1443462",
+      "credit": "Kaplans Auktioner — original auction photography",
+      "mediaKind": "photograph",
+      "origin": "Original Kaplans lot 1443462 and rendered specimen photos",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Dark dial, three registers, tachymeter bezel and Oyster links visible. Dial material is unverified. Scope is limited to this photographed exterior. The case remains closed."
+      }
+    },
+    {
+      "id": "rolex-116509h-kaplans-1443462-caseback",
+      "brand": "ROLEX",
+      "references": [
+        "116509H"
+      ],
+      "representativeFor": [],
+      "variant": "116509H — circa 2017 white gold Daytona on Oysterlock",
+      "category": "caseback",
+      "title": "Closed solid caseback",
+      "caption": "Closed solid caseback with brushed centre and toothed rim visible.",
+      "image": "https://kaplansimages.azureedge.net/en/varubild/lo-res/1443462/2",
+      "source": "https://www.kaplans.se/en/auktioner/3405/vara/1443462",
+      "credit": "Kaplans Auktioner — original auction photography",
+      "mediaKind": "photograph",
+      "origin": "Original Kaplans lot 1443462 and rendered specimen photos",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Closed solid caseback with brushed centre and toothed rim visible. Scope is limited to this photographed exterior. The case remains closed."
+      }
+    },
+    {
+      "id": "rolex-116509h-kaplans-1443462-braceletClasp",
+      "brand": "ROLEX",
+      "references": [
+        "116509H"
+      ],
+      "representativeFor": [],
+      "variant": "116509H — circa 2017 white gold Daytona on Oysterlock",
+      "category": "braceletClasp",
+      "title": "Oyster bracelet and closed outer clasp",
+      "caption": "Oyster links and closed outer clasp with crown emblem visible. Interior, clasp code and Easylink mechanism are unverified visually.",
+      "image": "https://kaplansimages.azureedge.net/en/varubild/lo-res/1443462/2",
+      "source": "https://www.kaplans.se/en/auktioner/3405/vara/1443462",
+      "credit": "Kaplans Auktioner — original auction photography",
+      "mediaKind": "photograph",
+      "origin": "Original Kaplans lot 1443462 and rendered specimen photos",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Oyster links and closed outer clasp with crown emblem visible. Interior, clasp code and Easylink mechanism are unverified visually. Scope is limited to this photographed exterior. The case remains closed."
+      }
     }
   ]
 }
