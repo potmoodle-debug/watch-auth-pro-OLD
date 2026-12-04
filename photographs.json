@@ -44980,6 +44980,38 @@
         "loadedAt": "2026-12-04",
         "evidence": "Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Oyster links and closed outer clasp with crown emblem visible. Interior, clasp code and Easylink mechanism are unverified visually. Scope is limited to this photographed exterior. The case remains closed."
       }
+    },
+    {
+      "id": "rolex-116509h-ineichen-181-movement",
+      "brand": "ROLEX",
+      "references": [
+        "116509H"
+      ],
+      "representativeFor": [],
+      "variant": "116509H — 2011 white gold Daytona with white Arabic dial",
+      "category": "movement",
+      "title": "Opened Daytona calibre 4130",
+      "caption": "Opened case with a visible 4130 stamp, DAYTONA lettering, rotor and balance.",
+      "image": "https://ineichen.com/upload/iblock/bc4/vves8hryccro18vk9mla3ex7cmqzx66f.jpg",
+      "source": "https://ineichen.com/auctions/175-2/181/",
+      "credit": "Ineichen Auctioneers — original lot photography",
+      "mediaKind": "photograph",
+      "depictsMovement": true,
+      "origin": "Original Ineichen auction 175 lot 181",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Original Ineichen lot 181 identifies 2011 Rolex 116509H, white gold, white Arabic dial with black registers, Oyster 78599 and calibre 4130. All ten gallery frames contact-inspected; opened-case photograph inspected at original size. The 4130 stamp and DAYTONA lettering are legible, with rotor, balance and chronograph components visible. Scope is the photographed 2011 execution; no transfer to unsuffixed 116509 or to another calibre or dial execution.",
+        "imageDimensions": {
+          "width": 2500,
+          "height": 1667
+        },
+        "imageSha256": "9bd7212095b543bd88cc7e1933e2167a005f99f393ab4861f312deb0f998b399"
+      }
     }
   ]
 }
