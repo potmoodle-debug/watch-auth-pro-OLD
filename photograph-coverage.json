@@ -4,30 +4,30 @@
   "counting": "Stored identifier keys deduplicate punctuation/case only; documented M-prefixed aliases and base/catalogue identifiers remain separate lookup keys. Patterns are source records, never claimed as enumerated exact references. Textual model research is not photograph verification: text-only source reviews remain in sourceRecordsUnreviewed and are separately counted by sourceRecordsTextOnly. verifiedAssets counts category/gallery entries; verifiedImageUrls counts distinct stored URLs; verifiedImageFiles deduplicates inspected file hashes (falling back to URL when unavailable).",
   "counts": {
     "repositoryRuleRecords": 937,
-    "repositoryResearchUpdates": 245,
-    "sourceRuleRecords": 1182,
+    "repositoryResearchUpdates": 246,
+    "sourceRuleRecords": 1183,
     "sharedReferenceFactRows": 982,
     "sharedVerifiedTextRows": 47,
     "importedCatalogueVariantRecords": 1465,
-    "sourceInventoryRecords": 2647,
-    "storedIdentifierKeys": 2447,
-    "sourceRecordsUnreviewed": 2262,
+    "sourceInventoryRecords": 2648,
+    "storedIdentifierKeys": 2448,
+    "sourceRecordsUnreviewed": 2263,
     "identifierKeysUnreviewed": 2007,
-    "identifierKeysReviewed": 440,
+    "identifierKeysReviewed": 441,
     "sourceRecordsReviewed": 385,
-    "reviewedIdentifierCategoryPairs": 1760,
-    "catalogueAssets": 1321,
+    "reviewedIdentifierCategoryPairs": 1764,
+    "catalogueAssets": 1324,
     "legacyAssets": 31,
-    "verifiedAssets": 1289,
-    "verifiedImageUrls": 1217,
-    "verifiedImageFiles": 1216,
+    "verifiedAssets": 1292,
+    "verifiedImageUrls": 1219,
+    "verifiedImageFiles": 1218,
     "pendingAssets": 20,
     "rejectedAssets": 12,
     "verifiedIdentifierKeysByCategory": {
-      "front": 389,
+      "front": 390,
       "movement": 170,
-      "caseback": 345,
-      "braceletClasp": 336
+      "caseback": 346,
+      "braceletClasp": 337
     },
     "byBrand": {
       "TUDOR": {
@@ -41,13 +41,13 @@
         }
       },
       "ROLEX": {
-        "storedIdentifierKeys": 1703,
+        "storedIdentifierKeys": 1704,
         "unreviewed": 1551,
         "verifiedByCategory": {
-          "front": 139,
+          "front": 140,
           "movement": 88,
-          "caseback": 146,
-          "braceletClasp": 143
+          "caseback": 147,
+          "braceletClasp": 144
         }
       },
       "BREITLING": {
@@ -1706,6 +1706,7 @@
     {"id":"UPDATE:SWATCH|SSX03W100N","brand":"SWATCH","key":"SSX03W100N","scope":"reference rule","status":"reviewed for photographs"},
     {"id":"UPDATE:SWATCH|SSX03L100N","brand":"SWATCH","key":"SSX03L100N","scope":"reference rule","status":"reviewed for photographs"},
     {"id":"UPDATE:SWATCH|SSX03W101N","brand":"SWATCH","key":"SSX03W101N","scope":"reference rule","status":"reviewed for photographs"},
+    {"id":"UPDATE:ROLEX|116509H","brand":"ROLEX","key":"116509H","scope":"reference rule","status":"unreviewed for photographs"},
     {"id":"CATALOGUE:M52506-0003","brand":"ROLEX","key":"m52506-0003","scope":"catalogue variant","status":"unreviewed for photographs"},
     {"id":"CATALOGUE:M52508-0002","brand":"ROLEX","key":"m52508-0002","scope":"catalogue variant","status":"unreviewed for photographs"},
     {"id":"CATALOGUE:M52508-0005","brand":"ROLEX","key":"m52508-0005","scope":"catalogue variant","status":"unreviewed for photographs"},
@@ -3487,6 +3488,7 @@
     {"brand":"ROLEX","reference":"1003","aliases":["1003"],"origins":["research updates"],"sources":["https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-silver-dial-vintage-steel-mens-watch-1003-32940/"],"reviewStatus":"reviewed","categories":{"front":{"status":"verified","photographIds":["queue-rolex1003-swe32940-front"],"candidateIds":["queue-rolex1003-swe32940-front"],"review":{"reviewedAt":"2026-10-19T10:33:39.896Z","evidence":"Original SWE32940 source page archived. All12source-associated files contact-inspected (0/1 duplicate); full0front,6case-reference,8openedmovement,9closedback/buckle,11strap/back inspected. Physical case1003 and movement1570 markings readable. Silver baton dial, T SWISS T printing, engine-turned-looking bezel, brown stitched strap and unsigned-looking tang buckle. No independent manufacture date, lume chemistry, material assay, factory strap/buckle originality or service history established. Seller1967-68 estimate/34mm/26jewels/timing/authentication claims are attributed, not independent proof. No1560/1530/1520 equivalence or universal1003 production-period assertion.","finding":"Representative source specimen inspected; period/date/material/parts originality remain research gaps."}},"movement":{"status":"verified","photographIds":["queue-rolex1003-swe32940-movement"],"candidateIds":["queue-rolex1003-swe32940-movement"],"review":{"reviewedAt":"2026-10-19T10:33:39.896Z","evidence":"Original SWE32940 source page archived. All12source-associated files contact-inspected (0/1 duplicate); full0front,6case-reference,8openedmovement,9closedback/buckle,11strap/back inspected. Physical case1003 and movement1570 markings readable. Silver baton dial, T SWISS T printing, engine-turned-looking bezel, brown stitched strap and unsigned-looking tang buckle. No independent manufacture date, lume chemistry, material assay, factory strap/buckle originality or service history established. Seller1967-68 estimate/34mm/26jewels/timing/authentication claims are attributed, not independent proof. No1560/1530/1520 equivalence or universal1003 production-period assertion.","finding":"Representative source specimen inspected; period/date/material/parts originality remain research gaps."}},"caseback":{"status":"verified","photographIds":["queue-rolex1003-swe32940-caseback"],"candidateIds":["queue-rolex1003-swe32940-caseback"],"review":{"reviewedAt":"2026-10-19T10:33:39.896Z","evidence":"Original SWE32940 source page archived. All12source-associated files contact-inspected (0/1 duplicate); full0front,6case-reference,8openedmovement,9closedback/buckle,11strap/back inspected. Physical case1003 and movement1570 markings readable. Silver baton dial, T SWISS T printing, engine-turned-looking bezel, brown stitched strap and unsigned-looking tang buckle. No independent manufacture date, lume chemistry, material assay, factory strap/buckle originality or service history established. Seller1967-68 estimate/34mm/26jewels/timing/authentication claims are attributed, not independent proof. No1560/1530/1520 equivalence or universal1003 production-period assertion.","finding":"Representative source specimen inspected; period/date/material/parts originality remain research gaps."}},"braceletClasp":{"status":"verified","photographIds":["queue-rolex1003-swe32940-braceletClasp"],"candidateIds":["queue-rolex1003-swe32940-braceletClasp"],"review":{"reviewedAt":"2026-10-19T10:33:39.896Z","evidence":"Original SWE32940 source page archived. All12source-associated files contact-inspected (0/1 duplicate); full0front,6case-reference,8openedmovement,9closedback/buckle,11strap/back inspected. Physical case1003 and movement1570 markings readable. Silver baton dial, T SWISS T printing, engine-turned-looking bezel, brown stitched strap and unsigned-looking tang buckle. No independent manufacture date, lume chemistry, material assay, factory strap/buckle originality or service history established. Seller1967-68 estimate/34mm/26jewels/timing/authentication claims are attributed, not independent proof. No1560/1530/1520 equivalence or universal1003 production-period assertion.","finding":"Representative source specimen inspected; period/date/material/parts originality remain research gaps."}}}},
     {"brand":"ROLEX","reference":"116139","aliases":["116139"],"origins":["research updates"],"sources":["https://www.swisswatchexpo.com/watches/rolex/mens-rolex/datejust/datejust-36-white-gold-blue-dial-black-strap-mens-116139-19157/"],"reviewStatus":"unreviewed","categories":{"front":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"movement":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"caseback":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"braceletClasp":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]}}},
     {"brand":"ROLEX","reference":"116400GV","aliases":["116400GV"],"origins":["research updates"],"sources":["https://content.rolex.com/dam/media/brochures/milgauss/m116400gv-0002.pdf"],"reviewStatus":"unreviewed","categories":{"front":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"movement":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"caseback":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"braceletClasp":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]}}},
+    {"brand":"ROLEX","reference":"116509H","aliases":["116509H"],"origins":["research updates"],"sources":["https://www.kaplans.se/en/auktioner/3405/vara/1443462"],"reviewStatus":"reviewed","categories":{"front":{"status":"verified","photographIds":["rolex-116509h-kaplans-1443462-front"],"candidateIds":["rolex-116509h-kaplans-1443462-front"],"review":{"reviewedAt":"2026-12-04","evidence":"https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Dark dial, three registers, tachymeter bezel and Oyster links visible. Dial material is unverified. Scope is limited to this photographed exterior. The case remains closed.","finding":"verified exact auction specimen"}},"movement":{"status":"reviewed gap — No opened movement photograph in the inspected auction gallery","photographIds":[],"candidateIds":[],"review":{"reviewedAt":"2026-12-04","evidence":"https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Use only for the auction-documented 116509H specimen. Keep its dial distinct from the Phillips rubellite specimen. The catalogue documents calibre 4130, and all gallery views show the case closed. Keep Movement empty pending an exact opened specimen.","finding":"No opened movement photograph in the inspected auction gallery"}},"caseback":{"status":"verified","photographIds":["rolex-116509h-kaplans-1443462-caseback"],"candidateIds":["rolex-116509h-kaplans-1443462-caseback"],"review":{"reviewedAt":"2026-12-04","evidence":"https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Closed solid caseback with brushed centre and toothed rim visible. Scope is limited to this photographed exterior. The case remains closed.","finding":"verified exact auction specimen"}},"braceletClasp":{"status":"verified","photographIds":["rolex-116509h-kaplans-1443462-braceletClasp"],"candidateIds":["rolex-116509h-kaplans-1443462-braceletClasp"],"review":{"reviewedAt":"2026-12-04","evidence":"https://www.kaplans.se/en/auktioner/3405/vara/1443462 — Auction documents exact 116509H, circa 2017, 18K white gold, calibre 4130 and Oysterlock with Easylink. Three original photographs visually inspected. Oyster links and closed outer clasp with crown emblem visible. Interior, clasp code and Easylink mechanism are unverified visually. Scope is limited to this photographed exterior. The case remains closed.","finding":"verified exact auction specimen"}}}},
     {"brand":"ROLEX","reference":"124270-0001","aliases":["124270-0001"],"origins":["research updates"],"sources":["https://www.rolex.com/watches/explorer/m124270-0001"],"reviewStatus":"reviewed","categories":{"front":{"status":"verified","photographIds":["rolex-124270-0001-1916-5083850-front"],"candidateIds":["legacy-015","rolex-124270-0001-1916-5083850-front"],"review":{"reviewedAt":"2026-12-03","evidence":"https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. Black 3-6-9 dial, smooth bezel and steel Oyster links visible. https://watchbox-cdn.imgix.net/posted-product-images/639286937287573103_R_3120.PA0000492719_V_360M_01.jpg?dpr=2&w=1314.1&auto=format%2Ccompress","finding":"verified exact-variant specimen"}},"movement":{"status":"reviewed gap — No opened movement view in the inspected gallery.","photographIds":[],"candidateIds":[],"review":{"reviewedAt":"2026-12-03","evidence":"https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. No opened movement view in the inspected gallery.","finding":"No opened movement view in the inspected gallery."}},"caseback":{"status":"reviewed gap — The display stand obscures the rear.","photographIds":[],"candidateIds":[],"review":{"reviewedAt":"2026-12-03","evidence":"https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. The display stand obscures the rear.","finding":"The display stand obscures the rear."}},"braceletClasp":{"status":"verified","photographIds":["rolex-124270-0001-1916-5083850-braceletClasp"],"candidateIds":["rolex-124270-0001-1916-5083850-braceletClasp"],"review":{"reviewedAt":"2026-12-03","evidence":"https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. Steel Oyster links and outer clasp profile visible. Interior and clasp markings remain unverified. https://watchbox-cdn.imgix.net/posted-product-images/639286937318515532_R_3120.PA0000492719_V_360M_15.jpg?dpr=2&w=1314.1&auto=format%2Ccompress","finding":"verified exact-variant specimen"}}}},
     {"brand":"ROLEX","reference":"126300-0007","aliases":["126300-0007"],"origins":["research updates"],"sources":["https://www.rolex.com/en-gb/watches/datejust/m126300-0007"],"reviewStatus":"unreviewed","categories":{"front":{"status":"awaiting visual/source inspection","photographIds":[],"candidateIds":["legacy-016"]},"movement":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"caseback":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"braceletClasp":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]}}},
     {"brand":"ROLEX","reference":"126331","aliases":["126331"],"origins":["research updates"],"sources":["https://www.rolex.com/en-us/watches/datejust/m126331-0001"],"reviewStatus":"unreviewed","categories":{"front":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"movement":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"caseback":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]},"braceletClasp":{"status":"unresolved — no verified source","photographIds":[],"candidateIds":[]}}},
