@@ -3,6 +3,58 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126333",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-yellow-gold-white-dial-mens-watch-126333-box-card-40546/ — Datejust 41 with white baton dial, steel and yellow gold, fluted bezel and two-tone Jubilee bracelet. Dealer identifies calibre 3235. Thirteen original gallery images contact-inspected. Case macro shows reference 126333. White baton dial, magnified date, fluted bezel and Jubilee bracelet. Representative white-dial Jubilee specimen for exact case reference 126333. Other dial and bracelet configurations require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-yellow-gold-white-dial-mens-watch-126333-box-card-40546/ — Datejust 41 with white baton dial, steel and yellow gold, fluted bezel and two-tone Jubilee bracelet. Dealer identifies calibre 3235. Thirteen original gallery images contact-inspected. Case macro shows reference 126333. Closed solid caseback visible through the bracelet. Representative white-dial Jubilee specimen for exact case reference 126333. Other dial and bracelet configurations require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-yellow-gold-white-dial-mens-watch-126333-box-card-40546/ — Datejust 41 with white baton dial, steel and yellow gold, fluted bezel and two-tone Jubilee bracelet. Dealer identifies calibre 3235. Thirteen original gallery images contact-inspected. Case macro shows reference 126333. Two-tone Jubilee links and closed outer clasp. Representative white-dial Jubilee specimen for exact case reference 126333. Other dial and bracelet configurations require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-yellow-gold-white-dial-mens-watch-126333-box-card-40546/ — Datejust 41 with white baton dial, steel and yellow gold, fluted bezel and two-tone Jubilee bracelet. Dealer identifies calibre 3235. Thirteen original gallery images contact-inspected. Case macro shows reference 126333. Opened case shows the automatic rotor, balance and visible 3235 designation. Representative white-dial Jubilee specimen for exact case reference 126333. Other dial and bracelet configurations require separate evidence.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126506",
+      "categories": {
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.phillips.com/detail/rolex/233466 — Representative diamond-dial specimen for exact case reference 126506. No inferred retail suffix. The caseback image also depicts the movement and must be hidden in External mode. Oyster links are visible but the gallery does not verify the clasp.",
+          "finding": "Clasp unverified in inspected gallery"
+        },
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.phillips.com/detail/rolex/233466 — 2024 platinum Daytona with ice-blue baguette-diamond dial, chestnut-brown bezel and platinum Oyster bracelet. Auction identifies calibre 4131. All three original lot images retrieved and visually examined as a contact sheet. Ice-blue dial, baguette diamond markers and brown bezel visible. Representative diamond-dial specimen for exact case reference 126506. No inferred retail suffix. The caseback image also depicts the movement and must be hidden in External mode. Oyster links are visible but the gallery does not verify the clasp.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.phillips.com/detail/rolex/233466 — 2024 platinum Daytona with ice-blue baguette-diamond dial, chestnut-brown bezel and platinum Oyster bracelet. Auction identifies calibre 4131. All three original lot images retrieved and visually examined as a contact sheet. Closed sapphire exhibition caseback with movement visible. Representative diamond-dial specimen for exact case reference 126506. No inferred retail suffix. The caseback image also depicts the movement and must be hidden in External mode. Oyster links are visible but the gallery does not verify the clasp.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.phillips.com/detail/rolex/233466 — 2024 platinum Daytona with ice-blue baguette-diamond dial, chestnut-brown bezel and platinum Oyster bracelet. Auction identifies calibre 4131. All three original lot images retrieved and visually examined as a contact sheet. Gold-toned rotor and bridges visible through the closed display back. Calibre 4131 is auction documented. Representative diamond-dial specimen for exact case reference 126506. No inferred retail suffix. The caseback image also depicts the movement and must be hidden in External mode. Oyster links are visible but the gallery does not verify the clasp.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126003",
       "categories": {
         "movement": {
