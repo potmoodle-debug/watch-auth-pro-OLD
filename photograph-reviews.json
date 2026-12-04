@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "116333",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/datejust-ii/datejust-ii-steel-yellow-gold-mens-116333-box-card-25091/ — Datejust II, slate Roman dial, steel and yellow gold, fluted bezel, Oyster bracelet, calibre 3136. Dealer lists 2016. All 12 frames inspected in a contact sheet. Opened movement inspected at original size. Reference 116333 is visible on the case macro. Slate Roman dial, magnified date and yellow-gold fluted bezel. Representative slate Roman execution for exact case reference 116333 only. No retail suffix or neighbouring Datejust reference inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/datejust-ii/datejust-ii-steel-yellow-gold-mens-116333-box-card-25091/ — Datejust II, slate Roman dial, steel and yellow gold, fluted bezel, Oyster bracelet, calibre 3136. Dealer lists 2016. All 12 frames inspected in a contact sheet. Opened movement inspected at original size. Reference 116333 is visible on the case macro. Closed solid caseback visible inside the curve of the bracelet. Representative slate Roman execution for exact case reference 116333 only. No retail suffix or neighbouring Datejust reference inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/datejust-ii/datejust-ii-steel-yellow-gold-mens-116333-box-card-25091/ — Datejust II, slate Roman dial, steel and yellow gold, fluted bezel, Oyster bracelet, calibre 3136. Dealer lists 2016. All 12 frames inspected in a contact sheet. Opened movement inspected at original size. Reference 116333 is visible on the case macro. Two-tone Oyster links and outside of the closed clasp. Interior and codes unverified. Representative slate Roman execution for exact case reference 116333 only. No retail suffix or neighbouring Datejust reference inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/datejust-ii/datejust-ii-steel-yellow-gold-mens-116333-box-card-25091/ — Datejust II, slate Roman dial, steel and yellow gold, fluted bezel, Oyster bracelet, calibre 3136. Dealer lists 2016. All 12 frames inspected in a contact sheet. Opened movement inspected at original size. Reference 116333 is visible on the case macro. Opened case with legible 3136 stamp, rotor, balance and winding wheels. Representative slate Roman execution for exact case reference 116333 only. No retail suffix or neighbouring Datejust reference inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "114300",
       "categories": {
         "front": {
