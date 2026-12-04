@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "114300",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-39mm-blue-dial-steel-mens-watch-114300-53090/ — Oyster Perpetual 39, blue dial with green accents, steel Oyster bracelet, calibre 3132. Twelve listing frames contact-inspected. Opened movement checked at native resolution. The case image shows the 114300 reference. Blue no-date dial, green accents and smooth bezel. Representative blue-dial example for exact case reference 114300. Retail suffix and date need independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-39mm-blue-dial-steel-mens-watch-114300-53090/ — Oyster Perpetual 39, blue dial with green accents, steel Oyster bracelet, calibre 3132. Twelve listing frames contact-inspected. Opened movement checked at native resolution. The case image shows the 114300 reference. Closed solid caseback visible through the bracelet. Representative blue-dial example for exact case reference 114300. Retail suffix and date need independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-39mm-blue-dial-steel-mens-watch-114300-53090/ — Oyster Perpetual 39, blue dial with green accents, steel Oyster bracelet, calibre 3132. Twelve listing frames contact-inspected. Opened movement checked at native resolution. The case image shows the 114300 reference. Oyster links and closed outer clasp; clasp interior and markings unverified. Representative blue-dial example for exact case reference 114300. Retail suffix and date need independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-39mm-blue-dial-steel-mens-watch-114300-53090/ — Oyster Perpetual 39, blue dial with green accents, steel Oyster bracelet, calibre 3132. Twelve listing frames contact-inspected. Opened movement checked at native resolution. The case image shows the 114300 reference. Opened case shows a legible 3132 stamp, automatic rotor, balance and winding wheels. Representative blue-dial example for exact case reference 114300. Retail suffix and date need independent evidence.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "114200",
       "categories": {
         "front": {
