@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "116680",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-ii-44-steel-blue-cerachrom-bezel-mens-watch-116680-box-card-52488/ — 2016 Yacht-Master II, 44 mm steel, white regatta dial, blue Ring Command bezel and steel Oyster bracelet. Dealer identifies calibre 4161. Twelve original gallery frames contact-inspected. Opened movement inspected at native resolution. Full front shows white regatta dial, blue bezel, pushers and steel Oyster bracelet. Representative 2016 steel execution for exact case reference 116680. Later dial and hand configurations, retail suffixes, and other Yacht-Master II references require independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-ii-44-steel-blue-cerachrom-bezel-mens-watch-116680-box-card-52488/ — 2016 Yacht-Master II, 44 mm steel, white regatta dial, blue Ring Command bezel and steel Oyster bracelet. Dealer identifies calibre 4161. Twelve original gallery frames contact-inspected. Opened movement inspected at native resolution. Closed solid caseback is visible through the bracelet. Representative 2016 steel execution for exact case reference 116680. Later dial and hand configurations, retail suffixes, and other Yacht-Master II references require independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-ii-44-steel-blue-cerachrom-bezel-mens-watch-116680-box-card-52488/ — 2016 Yacht-Master II, 44 mm steel, white regatta dial, blue Ring Command bezel and steel Oyster bracelet. Dealer identifies calibre 4161. Twelve original gallery frames contact-inspected. Opened movement inspected at native resolution. Oyster links and outer clasp are visible. Interior and clasp markings are unverified. Representative 2016 steel execution for exact case reference 116680. Later dial and hand configurations, retail suffixes, and other Yacht-Master II references require independent evidence.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-ii-44-steel-blue-cerachrom-bezel-mens-watch-116680-box-card-52488/ — 2016 Yacht-Master II, 44 mm steel, white regatta dial, blue Ring Command bezel and steel Oyster bracelet. Dealer identifies calibre 4161. Twelve original gallery frames contact-inspected. Opened movement inspected at native resolution. Opened case, legible 4161 stamp, Yacht-Master II rotor lettering and visible chronograph components. Representative 2016 steel execution for exact case reference 116680. Later dial and hand configurations, retail suffixes, and other Yacht-Master II references require independent evidence.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "116333",
       "categories": {
         "front": {
