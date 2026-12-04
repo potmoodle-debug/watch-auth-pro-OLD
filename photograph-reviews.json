@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126603",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-seadweller-black-dial-steel-yellow-gold-mens-watch-126603-box-card-44608/ — Dealer-dated 2020 Sea-Dweller, 43 mm steel and 18K yellow gold, black dial and bezel, two-tone Oyster bracelet. Thirteen original gallery frames contact-inspected, including the case reference macro. Opened movement inspected at native resolution. Black dial and bezel, magnified date and two-tone Oyster links. Representative specimen for exact case number 126603. No retail suffix, different Sea-Dweller reference or shared-calibre equivalence inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-seadweller-black-dial-steel-yellow-gold-mens-watch-126603-box-card-44608/ — Dealer-dated 2020 Sea-Dweller, 43 mm steel and 18K yellow gold, black dial and bezel, two-tone Oyster bracelet. Thirteen original gallery frames contact-inspected, including the case reference macro. Opened movement inspected at native resolution. Closed solid caseback and surrounding engraving visible through the bracelet. Representative specimen for exact case number 126603. No retail suffix, different Sea-Dweller reference or shared-calibre equivalence inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-seadweller-black-dial-steel-yellow-gold-mens-watch-126603-box-card-44608/ — Dealer-dated 2020 Sea-Dweller, 43 mm steel and 18K yellow gold, black dial and bezel, two-tone Oyster bracelet. Thirteen original gallery frames contact-inspected, including the case reference macro. Opened movement inspected at native resolution. Two-tone Oyster links and closed outer clasp. Interior, adjustment and codes unverified. Representative specimen for exact case number 126603. No retail suffix, different Sea-Dweller reference or shared-calibre equivalence inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-seadweller-black-dial-steel-yellow-gold-mens-watch-126603-box-card-44608/ — Dealer-dated 2020 Sea-Dweller, 43 mm steel and 18K yellow gold, black dial and bezel, two-tone Oyster bracelet. Thirteen original gallery frames contact-inspected, including the case reference macro. Opened movement inspected at native resolution. Opened case with legible 3235 stamp, rotor, balance and blue hairspring. Representative specimen for exact case number 126603. No retail suffix, different Sea-Dweller reference or shared-calibre equivalence inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126518",
       "categories": {
         "front": {
