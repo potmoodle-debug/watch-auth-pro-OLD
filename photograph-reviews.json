@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126655",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-40mm-everose-rose-gold-oysterflex-mens-watch-126655-box-card-49645/ — Dealer-dated 2020 Yacht-Master 40, Everose gold, black dial and matte black Cerachrom bezel, black Oysterflex and Everose clasp. All eleven original gallery frames retrieved and contact-inspected. Case macro shows 126655. Dealer documents calibre 3235. Black dial and bezel, magnified date, Everose case and black Oysterflex. Representative 2020 black-dial Oysterflex specimen for exact case reference 126655. No retail suffix or transfer to other Yacht-Master cases inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-40mm-everose-rose-gold-oysterflex-mens-watch-126655-box-card-49645/ — Dealer-dated 2020 Yacht-Master 40, Everose gold, black dial and matte black Cerachrom bezel, black Oysterflex and Everose clasp. All eleven original gallery frames retrieved and contact-inspected. Case macro shows 126655. Dealer documents calibre 3235. Closed solid caseback clearly visible through the strap. Representative 2020 black-dial Oysterflex specimen for exact case reference 126655. No retail suffix or transfer to other Yacht-Master cases inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-40mm-everose-rose-gold-oysterflex-mens-watch-126655-box-card-49645/ — Dealer-dated 2020 Yacht-Master 40, Everose gold, black dial and matte black Cerachrom bezel, black Oysterflex and Everose clasp. All eleven original gallery frames retrieved and contact-inspected. Case macro shows 126655. Dealer documents calibre 3235. Black Oysterflex and exterior of closed Everose clasp. Interior and codes unverified. Representative 2020 black-dial Oysterflex specimen for exact case reference 126655. No retail suffix or transfer to other Yacht-Master cases inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-40mm-everose-rose-gold-oysterflex-mens-watch-126655-box-card-49645/ — Dealer-dated 2020 Yacht-Master 40, Everose gold, black dial and matte black Cerachrom bezel, black Oysterflex and Everose clasp. All eleven original gallery frames retrieved and contact-inspected. Case macro shows 126655. Dealer documents calibre 3235. Opened case shows the automatic rotor and balance. Dealer identifies calibre 3235. Representative 2020 black-dial Oysterflex specimen for exact case reference 126655. No retail suffix or transfer to other Yacht-Master cases inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126618",
       "categories": {
         "front": {
