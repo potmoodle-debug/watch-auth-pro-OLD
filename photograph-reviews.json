@@ -3,6 +3,58 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126618",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-submariner-18k-yellow-gold-black-dial-bezel-mens-watch-126618-box-card-53330/ — 2022 yellow-gold Submariner Date, black dial and bezel, gold Oyster bracelet. The case macro shows 126618 and the dealer card identifies LN. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Front view shows dial, bezel and Oyster bracelet of the documented specimen. Representative specimen for exact stored case reference 126618. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-submariner-18k-yellow-gold-black-dial-bezel-mens-watch-126618-box-card-53330/ — 2022 yellow-gold Submariner Date, black dial and bezel, gold Oyster bracelet. The case macro shows 126618 and the dealer card identifies LN. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Closed solid caseback visible through bracelet. Representative specimen for exact stored case reference 126618. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-submariner-18k-yellow-gold-black-dial-bezel-mens-watch-126618-box-card-53330/ — 2022 yellow-gold Submariner Date, black dial and bezel, gold Oyster bracelet. The case macro shows 126618 and the dealer card identifies LN. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Oyster links and outer clasp. Interior and codes unverified. Representative specimen for exact stored case reference 126618. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-submariner-18k-yellow-gold-black-dial-bezel-mens-watch-126618-box-card-53330/ — 2022 yellow-gold Submariner Date, black dial and bezel, gold Oyster bracelet. The case macro shows 126618 and the dealer card identifies LN. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Opened case shows automatic rotor and balance. Dealer identifies calibre 3235. Representative specimen for exact stored case reference 126618. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126622",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-steel-platinum-bezel-rhodium-dial-mens-watch-126622-box-card-51199/ — 2021 steel Yacht-Master 40, rhodium dial, platinum bezel and steel Oyster bracelet. Case macro shows 126622. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Front view shows dial, bezel and Oyster bracelet of the documented specimen. Representative specimen for exact stored case reference 126622. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-steel-platinum-bezel-rhodium-dial-mens-watch-126622-box-card-51199/ — 2021 steel Yacht-Master 40, rhodium dial, platinum bezel and steel Oyster bracelet. Case macro shows 126622. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Closed solid caseback visible through bracelet. Representative specimen for exact stored case reference 126622. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-steel-platinum-bezel-rhodium-dial-mens-watch-126622-box-card-51199/ — 2021 steel Yacht-Master 40, rhodium dial, platinum bezel and steel Oyster bracelet. Case macro shows 126622. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Oyster links and outer clasp. Interior and codes unverified. Representative specimen for exact stored case reference 126622. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-yachtmaster-steel-platinum-bezel-rhodium-dial-mens-watch-126622-box-card-51199/ — 2021 steel Yacht-Master 40, rhodium dial, platinum bezel and steel Oyster bracelet. Case macro shows 126622. All thirteen original frames downloaded and contact-inspected. Dealer documents calibre 3235. Opened case shows automatic rotor and balance. Dealer identifies calibre 3235. Representative specimen for exact stored case reference 126622. No additional suffix or neighbouring reference is inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126603",
       "categories": {
         "front": {
