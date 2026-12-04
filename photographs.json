@@ -45012,6 +45012,119 @@
         },
         "imageSha256": "9bd7212095b543bd88cc7e1933e2167a005f99f393ab4861f312deb0f998b399"
       }
+    },
+    {
+      "id": "rolex-114200-swe14892-front",
+      "brand": "ROLEX",
+      "references": [
+        "114200"
+      ],
+      "representativeFor": [
+        "114200"
+      ],
+      "variant": "114200 — silver Arabic dial, smooth bezel and steel Oyster bracelet",
+      "category": "front",
+      "title": "Silver Arabic dial and smooth bezel",
+      "caption": "Silver Arabic dial and smooth bezel.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/38/14892/rolex-oyster-perpetual-air-king-silver-dial-mens-watch-114200-165168_be9a29.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/",
+      "credit": "SwissWatchExpo, original specimen 14892",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 14892 listing and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Silver Arabic dial and smooth bezel. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence."
+      }
+    },
+    {
+      "id": "rolex-114200-swe14892-caseback",
+      "brand": "ROLEX",
+      "references": [
+        "114200"
+      ],
+      "representativeFor": [
+        "114200"
+      ],
+      "variant": "114200 — silver Arabic dial, smooth bezel and steel Oyster bracelet",
+      "category": "caseback",
+      "title": "Detached caseback interior",
+      "caption": "Detached solid caseback interior with engraved markings.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/38/14892/rolex-oyster-perpetual-air-king-silver-dial-mens-watch-114200-165173_b.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/",
+      "credit": "SwissWatchExpo, original specimen 14892",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 14892 listing and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Detached solid caseback interior with engraved markings. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence."
+      }
+    },
+    {
+      "id": "rolex-114200-swe14892-braceletClasp",
+      "brand": "ROLEX",
+      "references": [
+        "114200"
+      ],
+      "representativeFor": [
+        "114200"
+      ],
+      "variant": "114200 — silver Arabic dial, smooth bezel and steel Oyster bracelet",
+      "category": "braceletClasp",
+      "title": "Oyster bracelet and open clasp",
+      "caption": "Oyster links and open clasp with the case closed.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/38/14892/rolex-oyster-perpetual-air-king-silver-dial-mens-watch-114200-165175_b.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/",
+      "credit": "SwissWatchExpo, original specimen 14892",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 14892 listing and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Oyster links and open clasp with the case closed. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence."
+      }
+    },
+    {
+      "id": "rolex-114200-swe14892-movement",
+      "brand": "ROLEX",
+      "references": [
+        "114200"
+      ],
+      "representativeFor": [
+        "114200"
+      ],
+      "variant": "114200 — silver Arabic dial, smooth bezel and steel Oyster bracelet",
+      "category": "movement",
+      "title": "Opened Air-King movement",
+      "caption": "Opened case with Rolex-signed automatic assembly, rotor and winding wheels. Full calibre stamp is partly obscured and calibre 3130 comes from the exact specimen listing.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/38/14892/rolex-oyster-perpetual-air-king-silver-dial-mens-watch-114200-165174_b.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/",
+      "credit": "SwissWatchExpo, original specimen 14892",
+      "mediaKind": "photograph",
+      "depictsMovement": true,
+      "origin": "Original SwissWatchExpo specimen 14892 listing and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-04",
+        "loadedAt": "2026-12-04",
+        "evidence": "Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Opened case with Rolex-signed automatic assembly, rotor and winding wheels. Full calibre stamp is partly obscured and calibre 3130 comes from the exact specimen listing. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence."
+      }
     }
   ]
 }
