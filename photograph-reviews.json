@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126518",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-daytona-yellow-gold-champagne-dial-mens-watch-126518-box-card-85166/ — 2026 yellow-gold Daytona, champagne dial with black registers, black tachymeter bezel and Oysterflex strap. Twelve original gallery frames contact-inspected. The case macro reads 126518. Opened movement inspected at native resolution. Champagne dial, black registers and bezel, with Oysterflex strap. Representative execution for exact stamped case reference 126518. No LN alias, retail suffix or other dial configuration inferred.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-daytona-yellow-gold-champagne-dial-mens-watch-126518-box-card-85166/ — 2026 yellow-gold Daytona, champagne dial with black registers, black tachymeter bezel and Oysterflex strap. Twelve original gallery frames contact-inspected. The case macro reads 126518. Opened movement inspected at native resolution. Closed solid gold caseback visible through the strap. Representative execution for exact stamped case reference 126518. No LN alias, retail suffix or other dial configuration inferred.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-daytona-yellow-gold-champagne-dial-mens-watch-126518-box-card-85166/ — 2026 yellow-gold Daytona, champagne dial with black registers, black tachymeter bezel and Oysterflex strap. Twelve original gallery frames contact-inspected. The case macro reads 126518. Opened movement inspected at native resolution. Black Oysterflex and exterior of closed gold clasp. Representative execution for exact stamped case reference 126518. No LN alias, retail suffix or other dial configuration inferred.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-daytona-yellow-gold-champagne-dial-mens-watch-126518-box-card-85166/ — 2026 yellow-gold Daytona, champagne dial with black registers, black tachymeter bezel and Oysterflex strap. Twelve original gallery frames contact-inspected. The case macro reads 126518. Opened movement inspected at native resolution. Opened case shows clearly stamped calibre 4131, Daytona rotor and chronograph components. Representative execution for exact stamped case reference 126518. No LN alias, retail suffix or other dial configuration inferred.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126333",
       "categories": {
         "front": {
@@ -33,8 +59,8 @@
       "categories": {
         "braceletClasp": {
           "reviewedAt": "2026-12-04",
-          "evidence": "https://www.phillips.com/detail/rolex/233466 — Representative diamond-dial specimen for exact case reference 126506. No inferred retail suffix. The caseback image also depicts the movement and must be hidden in External mode. Oyster links are visible but the gallery does not verify the clasp.",
-          "finding": "Clasp unverified in inspected gallery"
+          "evidence": "https://nashvillewatch.com/product/rolex-daytona-platinum-ice-blue-baguette-diamond-dial-126506-2026/ — 2026 platinum Daytona with ice-blue baguette-diamond dial and Oyster bracelet. Eight original frames contact-inspected and dedicated clasp frame inspected at native resolution. Closed outer clasp, coronet, safety catch and Oyster links. Clasp interior and codes unverified. The dedicated clasp frame shows no movement. Exact case reference as documented by dealer. Separate specimen from the Phillips 2024 gallery. No retail suffix inferred.",
+          "finding": "verified representative specimen"
         },
         "front": {
           "reviewedAt": "2026-12-04",
