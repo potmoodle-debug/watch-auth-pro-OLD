@@ -3,6 +3,58 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "124270-0001",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. Black 3-6-9 dial, smooth bezel and steel Oyster links visible. https://watchbox-cdn.imgix.net/posted-product-images/639286937287573103_R_3120.PA0000492719_V_360M_01.jpg?dpr=2&w=1314.1&auto=format%2Ccompress",
+          "finding": "verified exact-variant specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. No opened movement view in the inspected gallery.",
+          "finding": "No opened movement view in the inspected gallery."
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. The display stand obscures the rear.",
+          "finding": "The display stand obscures the rear."
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/explorer/5083850/ — 2021 exact Rolex CPO specimen item 5083850. Four dealer stills visually inspected. Stand obscures the rear; no opened movement view. Steel Oyster links and outer clasp profile visible. Interior and clasp markings remain unverified. https://watchbox-cdn.imgix.net/posted-product-images/639286937318515532_R_3120.PA0000492719_V_360M_15.jpg?dpr=2&w=1314.1&auto=format%2Ccompress",
+          "finding": "verified exact-variant specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126610LN-0001",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/submariner/5088334/ — Active exact 2021 steel Oyster specimen, reached from the old listing redirect. Four dealer 360 gallery stills visually inspected. Solid caseback is obscured by stand; no movement view. Black dial and bezel, date magnifier and Oyster links clearly visible. https://watchbox-cdn.imgix.net/posted-product-images/639310431939366608_R_3120.PA0000499726_V_360M_01.jpg?dpr=2&w=1314.1&auto=format%2Ccompress",
+          "finding": "verified exact-variant specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/submariner/5088334/ — Active exact 2021 steel Oyster specimen, reached from the old listing redirect. Four dealer 360 gallery stills visually inspected. Solid caseback is obscured by stand; no movement view. No opened movement view in the inspected gallery.",
+          "finding": "No opened movement view in the inspected gallery."
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/submariner/5088334/ — Active exact 2021 steel Oyster specimen, reached from the old listing redirect. Four dealer 360 gallery stills visually inspected. Solid caseback is obscured by stand; no movement view. The display stand obscures the rear.",
+          "finding": "The display stand obscures the rear."
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-03",
+          "evidence": "https://www.the1916company.com/rolex-certified-pre-owned/submariner/5088334/ — Active exact 2021 steel Oyster specimen, reached from the old listing redirect. Four dealer 360 gallery stills visually inspected. Solid caseback is obscured by stand; no movement view. Oblique steel Oyster bracelet and outer clasp profile visible; clasp interior and markings remain unverified. https://watchbox-cdn.imgix.net/posted-product-images/639310431972494805_R_3120.PA0000499726_V_360M_15.jpg?dpr=2&w=1314.1&auto=format%2Ccompress",
+          "finding": "verified exact-variant specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126505-0001",
       "categories": {
         "front": {
