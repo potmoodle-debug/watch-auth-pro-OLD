@@ -3,6 +3,32 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "114200",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/ — Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Silver Arabic dial and smooth bezel. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/ — Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Detached solid caseback interior with engraved markings. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/ — Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Oyster links and open clasp with the case closed. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-04",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex/mens-rolex/air-king/oyster-perpetual-air-king-silver-dial-mens-114200-14892/ — Silver Arabic dial, smooth bezel, stainless-steel Oyster bracelet. Dealer identifies calibre 3130. All 11 original photos contact-inspected. Opened movement frame also inspected at native resolution. Opened case with Rolex-signed automatic assembly, rotor and winding wheels. Full calibre stamp is partly obscured and calibre 3130 comes from the exact specimen listing. Representative silver-dial specimen for the exact case reference only. Period and full retail suffix require separate evidence.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "116509H",
       "categories": {
         "front": {
