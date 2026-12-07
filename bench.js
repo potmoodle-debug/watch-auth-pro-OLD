@@ -1,8 +1,8 @@
 import {brandChoices,splitResearchRecords,researchOutcomeHTML} from './research-review.js?v=queue20261020';
 import {researchPack,showResearchPack,clearResearchExport} from './research-export.js?v=queueexport01';
 import {createResearchDetails} from './research-details.js?v=queueinspect01';
-import {matchingPhotographs,potentialPhotographs,mergeReferenceRules} from './photographs.js?v=partial01';
-import {renderPhotoGallery} from './photo-gallery.js?v=search01';
+import {matchingPhotographs,calibreComparisonPhotographs,potentialPhotographs,mergeReferenceRules} from './photographs.js?v=calibre01';
+import {renderPhotoGallery} from './photo-gallery.js?v=calibre01';
 import {setupPhotoSearch} from './photo-search.js?v=search01';
 import {performanceStats,resetCorrections,defaultWorkday,workdayBlocks} from './performance.js?v=finishclock01';
 import {rolexLecGuidance} from './rolex-lec.js?v=lec-research01';
@@ -164,7 +164,8 @@ function renderCurrentPhotographs(s=safetyRule(intelligence.safety,$('brand').va
  const brand=$('brand').value,reference=$('reference').value;
  const photos=matchingPhotographs(photographs,brand,reference,{externalOnly});
  $('images').hidden=false;
- renderPhotoGallery($('visuals'),photos,{externalOnly});
+ const comparisons=calibreComparisonPhotographs(photographs,brand,reference,rule,{externalOnly});
+ renderPhotoGallery($('visuals'),photos.concat(comparisons),{externalOnly});
  const potential=photos.length?[]:potentialPhotographs(photographs,brand,reference,{externalOnly});
  $('potentialPhotos').hidden=!potential.length;
  $('potentialPhotoSummary').textContent='Showing '+Math.min(8,potential.length)+' of '+potential.length+' possible photographs. Confirm the full reference and variant before comparing. Use Search images to explore more.';

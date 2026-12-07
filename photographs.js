@@ -40,6 +40,21 @@ export function matchingPhotographs(catalogue,brand,reference,options){
  return selectPhotographs(catalogue,p=>photographMatch(p,brand,reference),options);
 }
 
+// A calibre comparison uses a separately documented execution and never enters
+// exact-reference coverage or photo search as a photograph of the target watch.
+export function calibreComparisonPhotographs(catalogue,brand,reference,rule,{externalOnly=false}={}){
+ const ref=normalize(reference);
+ if(externalOnly||normalize(brand)!=='ROLEX'||normalize(rule?.brand)!=='ROLEX'||
+    !(rule.refs||[]).some(value=>normalize(value)===ref)||rule.calibre?.length!==1||
+    rule.calibre[0]!=='3235'||!['126610LN','126610LN0001','M126610LN0001'].includes(ref))return [];
+ if(matchingPhotographs(catalogue,brand,reference).some(photo=>photo.category==='movement'))return [];
+ const example=catalogue.find(photo=>photo.id==='rolex-126603-swe44608-movement'&&verifiedPhotograph(photo));
+ if(!example)return [];
+ return [{...example,matchScope:'Calibre comparison only',calibreComparison:true,
+  title:'Rolex calibre 3235 comparison',
+  caption:'Photographed in a Sea-Dweller 126603. Compare the movement layout only. This image does not verify the inspected watch or its components.'}];
+}
+
 export function potentialPhotographs(catalogue,brand,reference,options){
  const prefix=normalize(reference),brandKey=normalize(brand);
  if(!brandKey||prefix.length<3)return [];
