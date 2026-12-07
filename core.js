@@ -26,7 +26,7 @@ export function finalNote(record){
  const lines=[[record.brand,record.reference?'Ref. '+record.reference:''].filter(Boolean).join(' — ')];
  if(record.serial)lines.push('Serial: '+record.serial);
  const d=record.details||{};
- if(d.comments)lines.push('Observations: '+d.comments);
+ if(d.comments?.trim())lines.unshift('Observations: '+d.comments.trim());
  if(d.issue)lines.push('Issue recorded: '+d.issue);
  if(record.outcome&&record.outcome!=='recorded')lines.push('Authenticator decision: '+record.outcome);
  for(const [key,label] of [['movementType','Movement technology'],['calibre','Observed calibre'],['clasp','Clasp / bracelet'],['overall','Overall condition'],['battery','Battery changed']])if(d[key])lines.push(label+': '+(key==='movementType'&&d[key].startsWith('Unknown')?'Unknown':d[key]));

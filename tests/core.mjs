@@ -16,7 +16,7 @@ test('Generated note puts observations and exceptions in the first five lines',(
   comments:'Check the crown before proceeding.',issue:'Crown does not seat.'
  }});
  assert.deepEqual(note.split('\n').slice(0,5),[
-  'Rolex — Ref. 126610LN','Serial: DEMO','Observations: Check the crown before proceeding.',
+  'Observations: Check the crown before proceeding.','Rolex — Ref. 126610LN','Serial: DEMO',
   'Issue recorded: Crown does not seat.','Authenticator decision: Further review'
  ]);
  assert.match(note,/Movement condition: MC1/);
