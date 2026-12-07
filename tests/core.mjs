@@ -9,3 +9,15 @@ test('Sinn safety covers gas-filled T1, oil-filled UX and unresolved EZM',()=>{f
 test('Note includes observations, no inferred verification',()=>{const n=finalNote({brand:'Tudor',reference:'25600T',details:{conditions:['Dirty'],calibre:'MT5612',externalOnly:false},outcome:'recorded'});assert.match(n,/Movement condition: MC2/);assert.doesNotMatch(n,/Dirty/);assert.match(n,/Observed calibre: MT5612/);assert.doesNotMatch(n,/no discrepancy|reviewed|authenticated|verified/i);});
 test('RMAs and corrections affect the same daily total',()=>{const m=metrics([{workflow:'authentication',contribution:1},{workflow:'rma',contribution:1},{workflow:'correction',contribution:-1}],50);assert.equal(m.completed,1);assert.equal(m.remaining,49);assert.equal(m.percent,2);assert.equal(m.rmas,1);});
 test('London midnight and daylight saving boundaries',()=>{assert.equal(londonDay(new Date('2026-10-08T23:30:00Z')),'2026-10-09');assert.equal(londonDay(new Date('2026-12-08T23:30:00Z')),'2026-12-08');});
+
+test('Generated note puts observations and exceptions in the first five lines',()=>{
+ const note=finalNote({brand:'Rolex',reference:'126610LN',serial:'DEMO',outcome:'Further review',details:{
+  movementType:'Automatic',calibre:'3235',clasp:'Oyster',overall:'Good',battery:'No',conditions:['Clean'],
+  comments:'Check the crown before proceeding.',issue:'Crown does not seat.'
+ }});
+ assert.deepEqual(note.split('\n').slice(0,5),[
+  'Rolex — Ref. 126610LN','Serial: DEMO','Observations: Check the crown before proceeding.',
+  'Issue recorded: Crown does not seat.','Authenticator decision: Further review'
+ ]);
+ assert.match(note,/Movement condition: MC1/);
+});
