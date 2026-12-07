@@ -8,7 +8,7 @@ export function renderPhotoGallery(container,photos,{externalOnly=false,searchRe
  container.innerHTML=categories.map(([key,label])=>{
   const rows=photos.filter(p=>p.category===key);
   const restricted=externalOnly&&key==='movement';
-  return '<section class="photo-category" data-category="'+key+'"><div class="heading"><h3>'+label+'</h3><small>'+rows.length+' verified</small></div>'+
+  return '<section class="photo-category" data-category="'+key+'"><div class="heading"><h3>'+label+'</h3><small>'+(rows.some(p=>p.calibreComparison)?'Calibre comparison':rows.length+' verified')+'</small></div>'+
    (restricted?'<p class="photo-gap">External inspection only — movement photographs withheld.</p>':!rows.length?'<p class="photo-gap">'+(searchResults?'No results in this category.':'No verified photograph attached. Source review remains unresolved.')+'</p>':'<div class="photo-grid">'+rows.map(p=>'<figure><button type="button" class="photo-open" data-photo-id="'+esc(p.id)+'" aria-label="Enlarge '+esc(p.title)+'"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="'+esc(p.image)+'" alt="'+esc(p.title+' — '+p.variant)+'"><span>Click to enlarge</span></button><figcaption><strong>'+esc(p.title)+'</strong><p class="photo-scope">'+esc(p.matchScope)+' · '+esc(p.variant)+'</p><p>'+esc(p.caption)+'</p><small>'+esc(p.credit)+'</small><p>'+sourceLink(p)+'</p></figcaption></figure>').join('')+'</div>')+'</section>';
  }).join('');
  container.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{
