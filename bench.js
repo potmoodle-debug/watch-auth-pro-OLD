@@ -215,8 +215,12 @@ function compare(){
  }
  $('technologyReminder').hidden=!reminder;
  if(reminder){
-  $('technologyReminder').className='notice '+reminder.level;
-  $('technologyReminder').textContent=reminder.text+(!movementTypeManual&&automaticTechnologyOptions[reminder.expected]?' Technology selected from the observed calibre. You can change it.':'');
+  const callout=$('technologyReminder');
+  const autoSelected=!movementTypeManual&&!!automaticTechnologyOptions[reminder.expected]&&!!technology.value;
+  callout.dataset.level=reminder.level;
+  callout.querySelector('strong').textContent=reminder.level==='caution'?'Check movement technology':
+   autoSelected?'Confirm auto-selected movement technology':reminder.expected?'Movement technology guidance':'Movement technology needs confirmation';
+  callout.querySelector('span').textContent=reminder.text+(autoSelected?' Check the dropdown and change it if needed.':'');
  }
  const result=movementResult(rule,calibre);
  $('movementCheck').hidden=!result;
