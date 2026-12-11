@@ -40,3 +40,19 @@ for(const [brand,calibre,expected,choice] of [
 }
 assert.equal(check('Seiko','5M62A','',{rules:catalogue}).expected,undefined);
 assert.equal(check('Rolex','5M62','',{rules:catalogue}).expected,undefined);
+
+for(const [brand,calibres,expected] of [
+ ['Rolex',['3130','3135'],'automatic'],
+ ['Seiko',['4R35','4R36','6R35','7S26'],'automatic'],
+ ['Seiko',['V157','V175','V192'],'Solar quartz'],
+ ['Grand Seiko',['9S65'],'automatic'],
+ ['Hamilton',['H-10'],'automatic'],
+ ['Hamilton',['H-50'],'manual'],
+ ['Citizen',['E168'],'Solar quartz']
+]){
+ for(const calibre of calibres){
+  assert.equal(check(brand,calibre,'',{rules:catalogue}).expected,expected);
+  assert.equal(check(brand,calibre+'X','',{rules:catalogue}).expected,undefined);
+  assert.equal(check('Other',calibre,'',{rules:catalogue}).expected,undefined);
+ }
+}

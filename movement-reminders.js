@@ -1,5 +1,22 @@
 import {normalize} from './core.js?v=helpers01';
   const RULES = [
+    // Exact calibre identifiers from manufacturer specifications or original auction catalogues.
+    // https://www.phillips.com/detail/rolex/HK080424/8001
+    // https://content.rolex.com/dam/media/brochures/submariner/m116613lb-0005.pdf
+    {brands:['Rolex'],aliases:[/^(3130|3135)$/],expected:'automatic',label:'Rolex 3130 / 3135',note:'Automatic winding.'},
+    // https://www.seikowatches.com/us-en/-/media/Files/Common/Seiko/instructions/English/7/7S26/7S26.pdf
+    // https://www.seikowatches.com/instructions/html/SEIKO_6R35_D_EN/BONDSYkqbeszsf
+    {brands:['Seiko'],aliases:[/^(4R35|4R36|6R35|7S26)$/],expected:'automatic',label:'Seiko mechanical calibre',note:'Automatic winding.'},
+    // https://www.seikowatches.com/us-en/customerservice/instruction?caliberNumber=&idx=V&language=en
+    {brands:['Seiko'],aliases:[/^(V157|V175|V192)$/],expected:'Solar quartz',label:'Seiko Solar',note:'Light-powered quartz.'},
+    // https://www.grand-seiko.com/uk-en/collections/movement/mechanical/9S65
+    {brands:['Grand Seiko'],aliases:[/^9S65$/],expected:'automatic',label:'Grand Seiko 9S65',note:'Automatic winding.'},
+    // https://www.hamiltonwatch.com/de-de/h70455533-khaki-field-auto.html
+    // https://www.hamiltonwatch.com/en-us/h69439931-khaki-field-mechanical.html
+    {brands:['Hamilton'],aliases:[/^H-?10$/],expected:'automatic',label:'Hamilton H-10',note:'Automatic winding.'},
+    {brands:['Hamilton'],aliases:[/^H-?50$/],expected:'manual',label:'Hamilton H-50',note:'Manual winding.'},
+    // https://www.citizenwatch-global.com/support/html/en/e168/e168.html
+    {brands:['Citizen'],aliases:[/^E168$/],expected:'Solar quartz',label:'Citizen E168 Eco-Drive',note:'Light-powered quartz.'},
     {
       brands: ['Seiko'],
       // Seiko's instruction index names each of these exact Kinetic calibres.
