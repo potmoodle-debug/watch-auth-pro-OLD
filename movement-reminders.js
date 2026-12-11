@@ -81,5 +81,51 @@ import {normalize} from './core.js?v=helpers01';
       confirm: true
     }
   ];
-export function technologyReminder(brand,calibre,type){const c=String(calibre||'').trim().toUpperCase().replace(/\bCALIBRE\b|\bCAL\.?\b/g,'CAL ').replace(/[^A-Z0-9-]+/g,' ').replace(/\s+/g,' ').trim();const r=RULES.find(r=>(!r.brands||r.brands.some(b=>normalize(b)===normalize(brand)))&&r.aliases.some(x=>x.test(c)));if(!r||/not opened/i.test(type))return null;const selected=/manual|hand.?wind/i.test(type)?'manual':/automatic|self.?wind/i.test(type)?'automatic':/quartz|battery/i.test(type)?'quartz':'';return {level:selected&&selected!==r.expected?'caution':selected?'match':'notice',text:r.label+': '+r.note+(selected&&selected!==r.expected?' Selected technology conflicts — recheck it.':!selected?' Select the movement technology after examining the watch.':'')};}
 
+function technologyKind(value){
+ const text=String(value||'').toLowerCase();
+ if(/spring drive/.test(text)){
+  if(/manual|hand.?wind/.test(text))return 'manual Spring Drive';
+  if(/automatic|self.?wind/.test(text))return 'automatic Spring Drive';
+  return 'Spring Drive';
+ }
+ if(/kinetic|autoquartz/.test(text))return 'Kinetic / Autoquartz';
+ if(/meca.?quartz/.test(text))return 'meca-quartz';
+ if(/tuning.?fork/.test(text))return 'tuning-fork electronic';
+ if(/electronic balance/.test(text))return 'electronic balance-wheel';
+ if(/electro.?mechanical/.test(text))return 'electro-mechanical';
+ const kinds=[
+  [/automatic|self.?wind/,'automatic'],
+  [/manual|hand.?wind/,'manual'],
+  [/quartz|solar/,'quartz']
+ ].filter(([pattern])=>pattern.test(text));
+ if(kinds.length===1)return kinds[0][1];
+ // Automatic movements can also be wound by hand.
+ if(kinds.length===2&&/automatic with manual winding/.test(text))return 'automatic';
+ return '';
+}
+
+const calibreKey=value=>normalize(String(value||'').trim().replace(/^CAL(?:IBRE)?\.?\s+(?=\S)/i,''));
+
+export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=false}={}){
+ if(externalOnly||/not opened/i.test(type)||!calibreKey(calibre))return null;
+ const brandKey=normalize(brand);
+ const observed=calibreKey(calibre);
+ const kinds=new Set(rules.filter(rule=>normalize(rule.brand)===brandKey&&
+  !rule.collectionOnly&&!/reference.dependent|not established|verify winding|requires physical/i.test(rule.technology||'')&&
+  rule.calibre?.length===1&&calibreKey(rule.calibre[0])===observed
+ ).map(rule=>technologyKind(rule.technology)).filter(Boolean));
+ if(kinds.size>1)return {level:'caution',text:'Conflicting technology records for this observed calibre. Recheck the movement and exact execution.'};
+ const legacyCalibre=String(calibre).trim().toUpperCase().replace(/^CAL(?:IBRE)?\.?\s+/,'').replace(/[^A-Z0-9-]+/g,' ').trim();
+ const legacy=RULES.find(rule=>(rule.brands?.some(value=>normalize(value)===brandKey)||
+  (!rule.brands&&/^(VALJOUX|LEMANIA|VENUS)\s/.test(legacyCalibre)))&&rule.aliases.some(pattern=>pattern.test(legacyCalibre)));
+ const expected=[...kinds][0]||legacy?.expected;
+ if(!expected)return {level:'notice',text:'Movement technology is unconfirmed for this observed calibre. Select it from your physical examination.'};
+ const selected=technologyKind(type);
+ const conflict=selected&&selected!==expected;
+ return {
+  level:conflict?'caution':selected?'match':'notice',
+  text:(kinds.size?'Observed calibre '+String(calibre).trim()+' — expected technology: '+expected+'.':legacy.label+': '+legacy.note)+
+   (conflict?' Selected technology conflicts — recheck it.':!selected?' Select the movement technology after examining the watch.':'')
+ };
+}
