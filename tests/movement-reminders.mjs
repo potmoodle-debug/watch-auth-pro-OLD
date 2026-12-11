@@ -73,3 +73,27 @@ for(const [brand,calibres,expected] of [
  }
 }
 assert.equal(check('Cartier','1904 ZZ MC','',{rules:catalogue}).expected,undefined);
+
+const priorityCases=[
+ ['Tudor','automatic',['T600','T601','T603']],
+ ['Rolex','automatic',['1520','1570','2135','2235','2236','3035','3132','3185','3186','3255','4030','4161']],
+ ['Rolex','quartz',['5035','5055']],
+ ['Omega','automatic',['3303','3313']],
+ ['Breitling','automatic',['B10','13','32']],
+ ['Breitling','manual',['B09']],
+ ['Breitling','quartz',['74','79']],
+ ['Cartier','automatic',['1904PSMC','049']],
+ ['Cartier','manual',['1917 MC','430 MC']],
+ ['TAG Heuer','automatic',['7','1887','Heuer 02','TH20-00','TH31-00']]
+];
+assert.equal(priorityCases.reduce((count,[,,calibres])=>count+calibres.length,0),34);
+for(const [brand,expected,calibres] of priorityCases){
+ for(const calibre of calibres){
+  const options={rules:catalogue};
+  assert.equal(check(brand,calibre,'',options).expected,expected,brand+' '+calibre);
+  const override=expected==='manual'?'Mechanical — Automatic':'Mechanical — Manual wind';
+  assert.equal(check(brand,calibre,override,options).level,'caution');
+  assert.equal(check(brand,calibre+'X','',options).expected,undefined);
+  assert.equal(check(brand,calibre,'',{...options,externalOnly:true}),null);
+ }
+}

@@ -149,6 +149,19 @@ function technologyKind(value){
 
 const calibreKey=value=>normalize(String(value||'').trim().replace(/^CAL(?:IBRE)?\.?\s+(?=\S)/i,''));
 
+// Brand-scoped exact identifiers from the six-brand coverage audit.
+const priorityCalibres = new Map([
+ ['TUDOR',{automatic:['T600','T601','T603']}],
+ ['ROLEX',{
+  automatic:['1520','1570','2135','2235','2236','3035','3132','3185','3186','3255','4030','4161'],
+  quartz:['5035','5055']
+ }],
+ ['OMEGA',{automatic:['3303','3313']}],
+ ['BREITLING',{automatic:['B10','13','32'],manual:['B09'],quartz:['74','79']}],
+ ['CARTIER',{automatic:['1904PSMC','049'],manual:['1917MC','430MC']}],
+ ['TAGHEUER',{automatic:['7','1887','HEUER02','TH2000','TH3100']}]
+]);
+
 export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=false}={}){
  if(externalOnly||/not opened/i.test(type)||!calibreKey(calibre))return null;
  const brandKey=normalize(brand);
@@ -159,6 +172,9 @@ export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=fal
    ['Spring Drive','manual Spring Drive','automatic Spring Drive','Kinetic / Autoquartz','Solar quartz'].includes(technologyKind(rule.technology)))&&
   rule.calibre.some(value=>calibreKey(value)===observed)
  ).map(rule=>technologyKind(rule.technology)).filter(Boolean));
+ const documented = Object.entries(priorityCalibres.get(brandKey)||{})
+  .find(([,calibres])=>calibres.includes(observed));
+ if(documented)kinds.add(documented[0]);
  if(kinds.size>1)return {level:'caution',text:'Conflicting technology records for this observed calibre. Recheck the movement and exact execution.'};
  const legacyCalibre=String(calibre).trim().toUpperCase().replace(/^CAL(?:IBRE)?\.?\s+/,'').replace(/[^A-Z0-9-]+/g,' ').trim();
  const legacy=RULES.find(rule=>(rule.brands?.some(value=>normalize(value)===brandKey)||
