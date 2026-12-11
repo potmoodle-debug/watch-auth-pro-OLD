@@ -56,3 +56,20 @@ for(const [brand,calibres,expected] of [
   assert.equal(check('Other',calibre,'',{rules:catalogue}).expected,undefined);
  }
 }
+
+for(const [brand,calibres,expected] of [
+ ['Breitling',['B01','Cal. B20','17'],'automatic'],
+ ['Cartier',['1847 MC','1847MC','1904 MC','1904-PS MC'],'automatic'],
+ ['TAG Heuer',['Calibre 5'],'automatic'],
+ ['Tissot',['Powermatic 80'],'automatic'],
+ ['Citizen',['8200'],'automatic'],
+ ['Citizen',['H800'],'Solar quartz']
+]){
+ for(const calibre of calibres){
+  assert.equal(check(brand,calibre,'',{rules:catalogue}).expected,expected);
+  assert.equal(check(brand,calibre,'Mechanical — Manual wind',{rules:catalogue}).level,'caution');
+  assert.equal(check(brand,calibre,'',{rules:catalogue,externalOnly:true}),null);
+  assert.equal(check('Other',calibre,'',{rules:catalogue}).expected,undefined);
+ }
+}
+assert.equal(check('Cartier','1904 ZZ MC','',{rules:catalogue}).expected,undefined);

@@ -1,5 +1,20 @@
 import {normalize} from './core.js?v=helpers01';
   const RULES = [
+    // https://www.breitling.com/us-en/watches/chronomat/chronomat-b01-42/AB0134101L1A1/
+    // https://www.breitling.com/ir-en/watches/superocean-heritage/superocean-heritage-b20-automatic-46/AB2020121B1S1/
+    // https://www.breitling.com/gb-en/watches/navitimer/navitimer-automatic-35/A17395161C1P1/
+    {brands:['Breitling'],aliases:[/^(?:BREITLING )?(?:B ?01|01|B ?20|17)$/],expected:'automatic',label:'Breitling B01 / B20 / 17',note:'Automatic winding.'},
+    // https://int.cartier.com/en/collections/watches/all-watches/santos-de-cartier-all/wssa0096-santos-de-cartier-watch.html
+    // https://www.sothebys.com/en/buy/auction/2025/fine-watches-3/reference-3389-calibre-de-cartier-a-stainless-2
+    {brands:['Cartier'],aliases:[/^(?:1847[ -]?MC|1904(?:[ -]PS)?[ -]?MC)$/],expected:'automatic',label:'Cartier 1847 MC / 1904 MC',note:'Automatic winding.'},
+    // https://www.tagheuer.com/int/en/timepieces/collections/tag-heuer-carrera/39-mm-calibre-5-automatic/WBN2110.BA0639.html
+    {brands:['TAG Heuer'],aliases:[/^5$/],expected:'automatic',label:'TAG Heuer Calibre 5',note:'Automatic winding.'},
+    // https://www.tissotwatches.com/en-us/tissot-world-know-how.html
+    {brands:['Tissot'],aliases:[/^POWERMATIC ?80$/],expected:'automatic',label:'Tissot Powermatic 80',note:'Automatic winding.'},
+    // https://citizenwatch-global.com/support/simple_pdf/8200.pdf
+    // https://citizenwatch-global.com/support/pdf/h800/e.pdf
+    {brands:['Citizen'],aliases:[/^8200$/],expected:'automatic',label:'Citizen 8200',note:'Automatic winding.'},
+    {brands:['Citizen'],aliases:[/^H800$/],expected:'Solar quartz',label:'Citizen H800 Eco-Drive',note:'Light-powered quartz.'},
     // Exact calibre identifiers from manufacturer specifications or original auction catalogues.
     // https://www.phillips.com/detail/rolex/HK080424/8001
     // https://content.rolex.com/dam/media/brochures/submariner/m116613lb-0005.pdf
