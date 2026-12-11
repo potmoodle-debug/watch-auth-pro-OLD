@@ -86,3 +86,19 @@
 #lookup[data-availability="potential"]{background:#513b1c;border-color:#d1a45e;color:#fff0d1}
 #lookup[data-availability="unavailable"]{background:#252d38;border-color:#657184;color:#e1e7f0}
 #lookup[data-availability]:not([data-availability=""]):hover{filter:brightness(1.15)}
+
+.technology-callout:not([hidden]){
+ display:grid;
+ gap:.3rem;
+ margin:12px 0 20px;
+ padding:14px 16px;
+ border:1px solid #b4945c;
+ border-inline-start:5px solid var(--amber);
+ background:#292419;
+ color:var(--ink);
+ font-size:.95rem;
+ overflow-wrap:anywhere;
+}
+.technology-callout strong{font-size:1.05rem;color:var(--amber)}
+.technology-callout[data-level="caution"]{background:#352024;border-color:var(--red)}
+.technology-callout[data-level="caution"] strong{color:var(--red)}
