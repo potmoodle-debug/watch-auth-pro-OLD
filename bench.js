@@ -6,7 +6,7 @@ import {renderPhotoGallery} from './photo-gallery.js?v=calibre01';
 import {setupPhotoSearch} from './photo-search.js?v=search01';
 import {performanceStats,resetCorrections,defaultWorkday,workdayBlocks} from './performance.js?v=finishclock01';
 import {rolexLecGuidance} from './rolex-lec.js?v=lec-research01';
-import {technologyReminder} from './movement-reminders.js?v=calibre-tech02';
+import {technologyReminder} from './movement-reminders.js?v=calibre-tech03';
 import {claspMatches,serialHints,needsResearch,replicaSignals} from './qol.js?v=photos01';
 import * as cloud from './cloud.js?v=replica01';
 import {setupReplicaGallery,replicaWarningHTML} from './replica-gallery.js?v=replica01';
@@ -17,7 +17,12 @@ const link=(url,label)=>safeUrl(url)?'<a target="_blank" rel="noopener" href="'+
 let localRules=[],photographs=[],intelligence={rules:[],safety:[],serial:{}},samples={},identity=null,rule=null,user=null,member=null,lookupVersion=0;
 let inspectionId=crypto.randomUUID(),pending=null,saved=false,noteDirty=false,logs=[],counterfeits=[],researchRequests=[],researchReviews=[],entryAction=null,entryId=null,lastDay=londonDay(),daily=null,serialTimer=null,pendingResearch=null;
 let movementTypeManual=false;
-const automaticTechnologyOptions={automatic:'Mechanical — Automatic',manual:'Mechanical — Manual wind',quartz:'Quartz'};
+const automaticTechnologyOptions={
+ automatic:'Mechanical — Automatic',manual:'Mechanical — Manual wind',quartz:'Quartz',
+ 'Spring Drive':'Spring Drive','automatic Spring Drive':'Spring Drive — Automatic',
+ 'manual Spring Drive':'Spring Drive — Manual wind','Kinetic / Autoquartz':'Kinetic / Autoquartz',
+ 'Solar quartz':'Quartz — Solar'
+};
 const inputIds=['brand','reference','serial','movementType','calibre','clasp','overall','comments','issue','battery'];
 const conditionNames=['Clean','Dirty','Rusted','Damaged','Modified','Aged','External only'];
 setupPhotoSearch({getPhotographs:()=>photographs,getContext:()=>({brand:$('brand').value.trim(),reference:$('reference').value.trim(),externalOnly:selectedConditions().includes('External only')||!!safetyRule(intelligence.safety,$('brand').value,$('reference').value,rule?.family||rule?.model||'')})});

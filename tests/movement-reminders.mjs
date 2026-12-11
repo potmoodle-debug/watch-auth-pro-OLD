@@ -21,3 +21,22 @@ for(const [brand,calibre,type] of [
 assert.match(check('Rolex','3235A','',{rules}).text,/unconfirmed/i);
 assert.match(check('Other','7750','',{rules}).text,/unconfirmed/i);
 assert.match(check('Rolex','3235','',{rules:[...rules,{brand:'Rolex',calibre:['3235'],technology:'Quartz'}]}).text,/conflicting/i);
+
+const catalogue=await import('node:fs').then(({readFileSync})=>[
+ ...JSON.parse(readFileSync(new URL('../intelligence.json',import.meta.url),'utf8')).rules,
+ ...JSON.parse(readFileSync(new URL('../research-updates-20261008.json',import.meta.url),'utf8'))
+]);
+for(const [brand,calibre,expected,choice] of [
+ ['Grand Seiko','9R65A','automatic Spring Drive','Spring Drive — Automatic'],
+ ['Grand Seiko','9R31A','manual Spring Drive','Spring Drive — Manual wind'],
+ ['Seiko','5M62','Kinetic / Autoquartz','Kinetic / Autoquartz'],
+ ['Seiko','3X62','Solar quartz','Quartz — Solar'],
+ ['TAG Heuer','TH50-00','Solar quartz','Quartz — Solar']
+]){
+ assert.equal(check(brand,calibre,'',{rules:catalogue}).expected,expected);
+ assert.equal(check(brand,calibre,choice,{rules:catalogue}).level,'match');
+ assert.equal(check(brand,calibre,'Mechanical — Automatic',{rules:catalogue}).level,'caution');
+ assert.equal(check(brand,calibre,choice,{rules:catalogue,externalOnly:true}),null);
+}
+assert.equal(check('Seiko','5M62A','',{rules:catalogue}).expected,undefined);
+assert.equal(check('Rolex','5M62','',{rules:catalogue}).expected,undefined);
