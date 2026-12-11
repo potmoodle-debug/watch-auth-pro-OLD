@@ -6,7 +6,7 @@ import {renderPhotoGallery} from './photo-gallery.js?v=calibre01';
 import {setupPhotoSearch} from './photo-search.js?v=search01';
 import {performanceStats,resetCorrections,defaultWorkday,workdayBlocks} from './performance.js?v=finishclock01';
 import {rolexLecGuidance} from './rolex-lec.js?v=lec-research01';
-import {technologyReminder} from './movement-reminders.js?v=calibre-tech01';
+import {technologyReminder} from './movement-reminders.js?v=calibre-tech02';
 import {claspMatches,serialHints,needsResearch,replicaSignals} from './qol.js?v=photos01';
 import * as cloud from './cloud.js?v=replica01';
 import {setupReplicaGallery,replicaWarningHTML} from './replica-gallery.js?v=replica01';
@@ -16,6 +16,8 @@ const safeUrl=v=>{try{const u=new URL(v);return ['https:','http:'].includes(u.pr
 const link=(url,label)=>safeUrl(url)?'<a target="_blank" rel="noopener" href="'+esc(safeUrl(url))+'">'+esc(label)+'</a>':esc(label);
 let localRules=[],photographs=[],intelligence={rules:[],safety:[],serial:{}},samples={},identity=null,rule=null,user=null,member=null,lookupVersion=0;
 let inspectionId=crypto.randomUUID(),pending=null,saved=false,noteDirty=false,logs=[],counterfeits=[],researchRequests=[],researchReviews=[],entryAction=null,entryId=null,lastDay=londonDay(),daily=null,serialTimer=null,pendingResearch=null;
+let movementTypeManual=false;
+const automaticTechnologyOptions={automatic:'Mechanical — Automatic',manual:'Mechanical — Manual wind',quartz:'Quartz'};
 const inputIds=['brand','reference','serial','movementType','calibre','clasp','overall','comments','issue','battery'];
 const conditionNames=['Clean','Dirty','Rusted','Damaged','Modified','Aged','External only'];
 setupPhotoSearch({getPhotographs:()=>photographs,getContext:()=>({brand:$('brand').value.trim(),reference:$('reference').value.trim(),externalOnly:selectedConditions().includes('External only')||!!safetyRule(intelligence.safety,$('brand').value,$('reference').value,rule?.family||rule?.model||'')})});
@@ -86,11 +88,12 @@ function collect(){
  return {id:inspectionId,author:user?.id,workflow:'authentication',...identityKey(),serial:$('serial').value.trim(),details,outcome:'recorded',contribution:1};
 }
 function generate(force=false){if(noteDirty&&!force)return;$('note').value=finalNote(collect());noteDirty=false;}
-function autosave(){if(saved)return;try{localStorage.setItem('benchauth.draft',JSON.stringify({inspectionId,values:Object.fromEntries(inputIds.map(x=>[x,$(x).value])),conditions:selectedConditions(),components:componentNames.map((_,i)=>$('component'+i).value),note:$('note').value,noteDirty,pending,pendingResearch}));}catch{status('Draft recovery is unavailable in this browser. Save the inspection before closing.',true);}}
+function autosave(){if(saved)return;try{localStorage.setItem('benchauth.draft',JSON.stringify({inspectionId,values:Object.fromEntries(inputIds.map(x=>[x,$(x).value])),conditions:selectedConditions(),components:componentNames.map((_,i)=>$('component'+i).value),note:$('note').value,noteDirty,pending,pendingResearch,movementTypeManual}));}catch{status('Draft recovery is unavailable in this browser. Save the inspection before closing.',true);}}
 function lockBench(lock){document.querySelectorAll('#bench input,#bench select,#bench textarea,#lookup,#regenerate,#suggestCalibre,.sample,[data-brand-choice]').forEach(el=>el.disabled=lock);$('saveTeamNote').disabled=lock;$('queueReference').disabled=lock;$('registerCounterfeit').disabled=lock;}
 async function reset(){
  if(!saved&&!(await confirmMissingClasp()))return false;
  if(!saved&&(pending||$('comments').value||$('calibre').value||selectedConditions().length||noteDirty)&&!confirm('Start the next watch and discard this unsaved draft?'))return false;
+ movementTypeManual=false;
  inputIds.forEach(id=>$(id).value='');
  document.querySelectorAll('#conditions input').forEach(x=>x.checked=false);componentNames.forEach((_,i)=>$('component'+i).value='');
  identity=null;rule=null;lookupVersion++;inspectionId=crypto.randomUUID();pending=null;pendingResearch=null;saved=false;noteDirty=false;$('note').value='';$('teamNote').value='';$('watchInfo').hidden=true;$('calibreChoices').hidden=true;setIntelligenceExpanded(false);$('movementCheck').hidden=true;$('technologyReminder').hidden=true;$('batteryField').hidden=true;$('saveState').textContent='Not saved';$('complete').disabled=false;$('complete').textContent='Save & start next watch ↑';lockBench(false);localStorage.removeItem('benchauth.draft');status('Ready for the next watch.');syncBrandButtons();$('brand').focus();return true;
@@ -192,7 +195,28 @@ function renderInfo(){
  const warnings=serialGuidance();$('alerts').innerHTML=warnings.map(x=>'<div class="notice stop">'+esc(x)+'</div>').join('');
  compare();generate();
 }
-function compare(){const reminder=technologyReminder($('brand').value,$('calibre').value,$('movementType').value,{rules:intelligence.rules,externalOnly:selectedConditions().includes('External only')||!!safetyRule(intelligence.safety,$('brand').value,$('reference').value,rule?.family||rule?.model||'')});$('technologyReminder').hidden=!reminder;if(reminder){$('technologyReminder').className='notice '+reminder.level;$('technologyReminder').textContent=reminder.text;}const result=movementResult(rule,$('calibre').value);$('movementCheck').hidden=!result;if(result){$('movementCheck').className='notice '+result.level;$('movementCheck').textContent=result.text;}}
+function compare(){
+ const technology=$('movementType');
+ const brand=$('brand').value,calibre=$('calibre').value;
+ const options={rules:intelligence.rules,externalOnly:selectedConditions().includes('External only')};
+ let reminder=technologyReminder(brand,calibre,technology.value,options);
+ if(!movementTypeManual&&!pending&&!saved){
+  const value=automaticTechnologyOptions[reminder?.expected]||'';
+  if(technology.value!==value){
+   technology.value=value;
+   enforceSafety();
+   reminder=technologyReminder(brand,calibre,value,options);
+  }
+ }
+ $('technologyReminder').hidden=!reminder;
+ if(reminder){
+  $('technologyReminder').className='notice '+reminder.level;
+  $('technologyReminder').textContent=reminder.text+(!movementTypeManual&&automaticTechnologyOptions[reminder.expected]?' Technology selected from the observed calibre. You can change it.':'');
+ }
+ const result=movementResult(rule,calibre);
+ $('movementCheck').hidden=!result;
+ if(result){$('movementCheck').className='notice '+result.level;$('movementCheck').textContent=result.text;}
+}
 async function lookup(){
  const b=$('brand').value.trim(),r=$('reference').value.trim();if(!b||!r)throw new Error('Enter a brand and case reference or model.');
  identity=identityKey();const version=++lookupVersion;rule=matchingRule(intelligence.rules,b,r);renderInfo();$('teamNotes').textContent=user&&member?'Loading team knowledge…':'Sign in to view and add shared team knowledge.';
@@ -299,7 +323,7 @@ $('conditions').innerHTML=conditionNames.map((name,i)=>'<label><input type="chec
 $('componentChecks').innerHTML=componentNames.map((x,i)=>'<label>'+esc(x)+'<select id="component'+i+'"><option value="">Not recorded</option><option>Checked</option><option>Concern</option><option>Not applicable</option></select></label>').join('');
 $('brand').addEventListener('input',syncBrandButtons);
 $('identifyPanel').addEventListener('click',e=>{const b=e.target.closest('[data-brand-choice]');if(!b||pending||saved)return;$('brand').value=b.dataset.brandChoice;$('brand').dispatchEvent(new Event('input',{bubbles:true}));$('reference').focus();});
-inputIds.forEach(id=>$(id).addEventListener('input',()=>{if(pending||saved)return;if(['brand','reference'].includes(id)){identity=null;rule=null;lookupVersion++;$('watchInfo').hidden=true;$('calibreChoices').hidden=true;setIntelligenceExpanded(false);$('teamNotes').textContent='';}renderReplicaFlags();const s=enforceSafety();if(s&&$('watchInfo').hidden)renderInfo();compare();if(!noteDirty)generate();autosave();if(['serial','clasp'].includes(id)&&identity){clearTimeout(serialTimer);serialTimer=setTimeout(()=>lookup().catch(e=>status(e.message,true)),400);}}));
+inputIds.forEach(id=>$(id).addEventListener('input',()=>{if(pending||saved)return;if(id==='movementType')movementTypeManual=true;if(['brand','reference'].includes(id)){identity=null;rule=null;lookupVersion++;$('watchInfo').hidden=true;$('calibreChoices').hidden=true;setIntelligenceExpanded(false);$('teamNotes').textContent='';}renderReplicaFlags();const s=enforceSafety();if(s&&$('watchInfo').hidden)renderInfo();compare();if(!noteDirty)generate();autosave();if(['serial','clasp'].includes(id)&&identity){clearTimeout(serialTimer);serialTimer=setTimeout(()=>lookup().catch(e=>status(e.message,true)),400);}}));
 $('omegaSeries').addEventListener('change',()=>{serialGuidance();});
 document.querySelectorAll('#conditions input').forEach(x=>x.addEventListener('change',()=>{enforceSafety();if(!$('watchInfo').hidden)renderCurrentPhotographs();updateWatchInformationButton();compare();generate();autosave();}));
 document.querySelectorAll('#componentChecks select').forEach(x=>x.addEventListener('change',autosave));
@@ -345,7 +369,7 @@ async function init(){
  try{const [data,pictures]=await Promise.all([fetch('intelligence.json?v=photos01',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Reference database unavailable.');return r.json();}),fetch('samples.json?v=photos01').then(r=>r.json())]);intelligence=data;const researched=await fetch('rolex-126505.json?v=photos01').then(r=>{if(!r.ok)throw new Error('Daytona research unavailable.');return r.json();});intelligence.rules=intelligence.rules.filter(r=>!(r.brand==='ROLEX'&&(r.refs||[]).includes('126505'))).concat([{...researched,benchStatus:'verified'}]);const updates=await fetch('research-updates-20261008.json?v=photos01',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Reviewed research unavailable.');return r.json();});intelligence.rules=updates.concat(intelligence.rules);localRules=intelligence.rules.slice();const catalogue=await fetch('photographs.json?v=photos01',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('Photograph catalogue unavailable.');return r.json();});photographs=catalogue.photographs;samples=pictures;
  renderBrandChoices();renderReferences();
  let draft;try{draft=JSON.parse(localStorage.getItem('benchauth.draft'));}catch{}
- if(draft){inspectionId=draft.inspectionId||inspectionId;for(const [k,v]of Object.entries(draft.values||{}))if($(k))$(k).value=v;document.querySelectorAll('#conditions input').forEach(x=>x.checked=draft.conditions?.includes(x.value));(draft.components||[]).forEach((v,i)=>$('component'+i).value=v);$('note').value=draft.note||'';noteDirty=!!draft.noteDirty;pending=draft.pending||null;pendingResearch=draft.pendingResearch||null;enforceSafety();if(pending){lockBench(true);$('complete').textContent='Retry saving this inspection';}status('Previous unsaved inspection draft restored.');}
+ if(draft){inspectionId=draft.inspectionId||inspectionId;for(const [k,v]of Object.entries(draft.values||{}))if($(k))$(k).value=v;document.querySelectorAll('#conditions input').forEach(x=>x.checked=draft.conditions?.includes(x.value));(draft.components||[]).forEach((v,i)=>$('component'+i).value=v);$('note').value=draft.note||'';noteDirty=!!draft.noteDirty;pending=draft.pending||null;pendingResearch=draft.pendingResearch||null;movementTypeManual=draft.movementTypeManual??!!$('movementType').value;enforceSafety();if(pending){lockBench(true);$('complete').textContent='Retry saving this inspection';}status('Previous unsaved inspection draft restored.');}
  syncBrandButtons();cloud.callback();await connect();if($('brand').value&&$('reference').value)await lookup();
  }catch(e){status(e.message,true);}
 }

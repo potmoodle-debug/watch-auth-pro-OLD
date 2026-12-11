@@ -124,6 +124,7 @@ export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=fal
  const selected=technologyKind(type);
  const conflict=selected&&selected!==expected;
  return {
+  expected,
   level:conflict?'caution':selected?'match':'notice',
   text:(kinds.size?'Observed calibre '+String(calibre).trim()+' — expected technology: '+expected+'.':legacy.label+': '+legacy.note)+
    (conflict?' Selected technology conflicts — recheck it.':!selected?' Select the movement technology after examining the watch.':'')
