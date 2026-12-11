@@ -6,7 +6,7 @@ import {renderPhotoGallery} from './photo-gallery.js?v=calibre01';
 import {setupPhotoSearch} from './photo-search.js?v=search01';
 import {performanceStats,resetCorrections,defaultWorkday,workdayBlocks} from './performance.js?v=finishclock01';
 import {rolexLecGuidance} from './rolex-lec.js?v=lec-research01';
-import {technologyReminder} from './movement-reminders.js?v=photos01';
+import {technologyReminder} from './movement-reminders.js?v=calibre-tech01';
 import {claspMatches,serialHints,needsResearch,replicaSignals} from './qol.js?v=photos01';
 import * as cloud from './cloud.js?v=replica01';
 import {setupReplicaGallery,replicaWarningHTML} from './replica-gallery.js?v=replica01';
@@ -192,7 +192,7 @@ function renderInfo(){
  const warnings=serialGuidance();$('alerts').innerHTML=warnings.map(x=>'<div class="notice stop">'+esc(x)+'</div>').join('');
  compare();generate();
 }
-function compare(){const reminder=technologyReminder($('brand').value,$('calibre').value,$('movementType').value);$('technologyReminder').hidden=!reminder;if(reminder){$('technologyReminder').className='notice '+reminder.level;$('technologyReminder').textContent=reminder.text;}const result=movementResult(rule,$('calibre').value);$('movementCheck').hidden=!result;if(result){$('movementCheck').className='notice '+result.level;$('movementCheck').textContent=result.text;}}
+function compare(){const reminder=technologyReminder($('brand').value,$('calibre').value,$('movementType').value,{rules:intelligence.rules,externalOnly:selectedConditions().includes('External only')||!!safetyRule(intelligence.safety,$('brand').value,$('reference').value,rule?.family||rule?.model||'')});$('technologyReminder').hidden=!reminder;if(reminder){$('technologyReminder').className='notice '+reminder.level;$('technologyReminder').textContent=reminder.text;}const result=movementResult(rule,$('calibre').value);$('movementCheck').hidden=!result;if(result){$('movementCheck').className='notice '+result.level;$('movementCheck').textContent=result.text;}}
 async function lookup(){
  const b=$('brand').value.trim(),r=$('reference').value.trim();if(!b||!r)throw new Error('Enter a brand and case reference or model.');
  identity=identityKey();const version=++lookupVersion;rule=matchingRule(intelligence.rules,b,r);renderInfo();$('teamNotes').textContent=user&&member?'Loading team knowledge…':'Sign in to view and add shared team knowledge.';

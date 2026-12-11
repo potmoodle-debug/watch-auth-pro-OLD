@@ -1,3 +1,23 @@
 import assert from 'node:assert/strict';import {technologyReminder as check} from '../movement-reminders.js';
-for(const [brand,calibre,expected] of [['TAG Heuer','11','automatic'],['Breitling','12','automatic'],['Zenith','3019 PHC','automatic'],['Seiko','6139','automatic'],['Omega','1045','automatic'],['Omega','3861','manual'],['Other','7750','automatic'],['Other','5100','automatic'],['Other','7733','manual'],['Other','2310','manual'],['Other','178','manual']]){assert.equal(check(brand,calibre,expected==='manual'?'Mechanical — Automatic (full rotor)':'Mechanical — Manual wind').level,'caution');assert.equal(check(brand,calibre,expected==='manual'?'Mechanical — Manual wind':'Mechanical — Automatic (full rotor)').level,'match');}
-assert.equal(check('Rolex','11','Mechanical — Manual wind'),null);assert.equal(check('Omega','3861','Unknown — Case not opened'),null);assert.equal(check('Omega','3861','').level,'notice');console.log('Movement technology conflicts, correct choices, brand scope and external-only suppression passed.');
+for(const [brand,calibre,expected] of [['TAG Heuer','11','automatic'],['Breitling','12','automatic'],['Zenith','3019 PHC','automatic'],['Seiko','6139','automatic'],['Omega','1045','automatic'],['Omega','3861','manual'],['Other','Valjoux 7750','automatic'],['Other','Lemania 5100','automatic'],['Other','Valjoux 7733','manual'],['Other','Lemania 2310','manual'],['Other','Venus 178','manual']]){assert.equal(check(brand,calibre,expected==='manual'?'Mechanical — Automatic (full rotor)':'Mechanical — Manual wind').level,'caution');assert.equal(check(brand,calibre,expected==='manual'?'Mechanical — Manual wind':'Mechanical — Automatic (full rotor)').level,'match');}
+assert.equal(check('Rolex','11','Mechanical — Manual wind').level,'notice');assert.equal(check('Omega','3861','Unknown — Case not opened'),null);assert.equal(check('Omega','3861','').level,'notice');console.log('Movement technology conflicts, correct choices, brand scope and external-only suppression passed.');
+
+const rules=[
+ {brand:'Rolex',calibre:['3235'],technology:'Self-winding mechanical movement'},
+ {brand:'Cartier',calibre:['157'],technology:'Quartz analogue'},
+ {brand:'Omega',calibre:['3861'],technology:'Manual-winding Co-Axial chronograph'},
+ {brand:'Grand Seiko',calibre:['9R65'],technology:'Spring Drive automatic'}
+];
+for(const [brand,calibre,type] of [
+ ['Rolex','Cal. 3235','Mechanical — Automatic (full rotor)'],
+ ['Cartier','157','Quartz — Analogue'],
+ ['Omega','3861','Mechanical — Manual wind'],
+ ['Grand Seiko','9R65','Spring Drive — Automatic']
+]){
+ assert.equal(check(brand,calibre,type,{rules}).level,'match');
+ assert.equal(check(brand,calibre,'Meca-quartz',{rules}).level,'caution');
+ assert.equal(check(brand,calibre,type,{rules,externalOnly:true}),null);
+}
+assert.match(check('Rolex','3235A','',{rules}).text,/unconfirmed/i);
+assert.match(check('Other','7750','',{rules}).text,/unconfirmed/i);
+assert.match(check('Rolex','3235','',{rules:[...rules,{brand:'Rolex',calibre:['3235'],technology:'Quartz'}]}).text,/conflicting/i);
