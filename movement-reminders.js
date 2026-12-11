@@ -1,6 +1,15 @@
 import {normalize} from './core.js?v=helpers01';
   const RULES = [
     {
+      brands: ['Seiko'],
+      // Seiko's instruction index names each of these exact Kinetic calibres.
+      // https://www.seikowatches.com/us-en/customerservice/instruction?language=en
+      aliases: [/^(?:5J22|5J32|5M42|5M43|5M62|5M63|5M65|5M82|5M83|5M84|5M85)$/],
+      expected: 'Kinetic / Autoquartz',
+      label: 'Seiko Kinetic',
+      note: 'Seiko documents this calibre as Kinetic.'
+    },
+    {
       brands: ['TAG Heuer', 'Heuer', 'Breitling', 'Hamilton'],
       aliases: [/^(?:CAL(?:IBRE)?\s*)?11$/i, /^(?:CAL(?:IBRE)?\s*)?12$/i, /^(?:CAL(?:IBRE)?\s*)?14$/i, /^(?:CAL(?:IBRE)?\s*)?15$/i],
       expected: 'automatic',
@@ -91,13 +100,14 @@ function technologyKind(value){
  }
  if(/kinetic|autoquartz/.test(text))return 'Kinetic / Autoquartz';
  if(/meca.?quartz/.test(text))return 'meca-quartz';
+ if(/\bsolar\b/.test(text))return 'Solar quartz';
  if(/tuning.?fork/.test(text))return 'tuning-fork electronic';
  if(/electronic balance/.test(text))return 'electronic balance-wheel';
  if(/electro.?mechanical/.test(text))return 'electro-mechanical';
  const kinds=[
   [/automatic|self.?wind/,'automatic'],
   [/manual|hand.?wind/,'manual'],
-  [/quartz|solar/,'quartz']
+  [/quartz/,'quartz']
  ].filter(([pattern])=>pattern.test(text));
  if(kinds.length===1)return kinds[0][1];
  // Automatic movements can also be wound by hand.
@@ -113,7 +123,9 @@ export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=fal
  const observed=calibreKey(calibre);
  const kinds=new Set(rules.filter(rule=>normalize(rule.brand)===brandKey&&
   !rule.collectionOnly&&!/reference.dependent|not established|verify winding|requires physical/i.test(rule.technology||'')&&
-  rule.calibre?.length===1&&calibreKey(rule.calibre[0])===observed
+  Array.isArray(rule.calibre)&&(rule.calibre.length===1||
+   ['Spring Drive','manual Spring Drive','automatic Spring Drive','Kinetic / Autoquartz','Solar quartz'].includes(technologyKind(rule.technology)))&&
+  rule.calibre.some(value=>calibreKey(value)===observed)
  ).map(rule=>technologyKind(rule.technology)).filter(Boolean));
  if(kinds.size>1)return {level:'caution',text:'Conflicting technology records for this observed calibre. Recheck the movement and exact execution.'};
  const legacyCalibre=String(calibre).trim().toUpperCase().replace(/^CAL(?:IBRE)?\.?\s+/,'').replace(/[^A-Z0-9-]+/g,' ').trim();
@@ -122,7 +134,8 @@ export function technologyReminder(brand,calibre,type,{rules=[],externalOnly=fal
  const expected=[...kinds][0]||legacy?.expected;
  if(!expected)return {level:'notice',text:'Movement technology is unconfirmed for this observed calibre. Select it from your physical examination.'};
  const selected=technologyKind(type);
- const conflict=selected&&selected!==expected;
+ const conflict=selected&&selected!==expected&&
+  !(expected==='Spring Drive'&&selected.endsWith('Spring Drive'));
  return {
   expected,
   level:conflict?'caution':selected?'match':'notice',
