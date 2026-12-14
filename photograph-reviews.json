@@ -13208,6 +13208,32 @@
           "finding": "Verified in-case1538 and6JEWELS; exact full retail reference attributed by original dealer listing."
         }
       }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126900",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-black-dial-steel-mens-watch-126900-box-card-54886/ — SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. Head-on view of the black dial, smooth bezel and steel Oyster bracelet.",
+          "finding": "verified representative specimen"
+        },
+        "movement": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-black-dial-steel-mens-watch-126900-box-card-54886/ — SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. The opened specimen shows the automatic rotor and movement. SwissWatchExpo documents calibre 3230.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-black-dial-steel-mens-watch-126900-box-card-54886/ — SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. Rear view shows the solid steel caseback and its profile.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-black-dial-steel-mens-watch-126900-box-card-54886/ — SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. Rear view shows the Oyster links and exterior of the closed clasp. Interior markings and clasp codes are outside this coverage.",
+          "finding": "verified representative specimen"
+        }
+      }
     }
   ],
   "sourceRecordReviews": [
