@@ -46899,6 +46899,62 @@
         "loadedAt": "2026-12-14",
         "evidence": "SwissWatchExpo specimen 47081 is a 2021 steel Explorer 36 with black 3/6/9 dial and Oyster bracelet. The original gallery was retrieved and visually inspected. The case engraving and dated guarantee card show 124270. The opened case shows the 3230 bridge engraving, balance and automatic rotor. The 3230 movement photographs for the two dealer specimens 60293 and 47081 show distinct case and movement details. Coverage applies to this photographed specimen and exact case reference."
       }
+    },
+    {
+      "id": "rolex-126610ln-swe64327-movement",
+      "brand": "ROLEX",
+      "references": [
+        "126610LN"
+      ],
+      "representativeFor": [
+        "126610LN"
+      ],
+      "variant": "126610LN — 2021 steel Submariner Date with black dial and bezel on Oyster",
+      "category": "movement",
+      "title": "Calibre 3235 in the opened case",
+      "caption": "In-case view of the automatic rotor, balance and 3235 bridge marking.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/31/rolex-submariner-ceramic-bezel-steel-mens-watch-126610-box-card-64327_6cbc1.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-ceramic-bezel-steel-mens-watch-126610-box-card-64327/",
+      "credit": "SwissWatchExpo, original specimen 64327",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 64327 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 64327 is a 2021 steel Submariner Date with black dial and bezel on Oyster. All 13 original gallery images were retrieved and visually inspected. The dated guarantee card and dealer listing identify 126610LN. The case engraving shows the numeric stem only. The opened case shows the automatic rotor and the 3235 bridge marking. Coverage is limited to the pictured configuration and exact reference."
+      }
+    },
+    {
+      "id": "rolex-126710blnr-swe77118-movement",
+      "brand": "ROLEX",
+      "references": [
+        "126710BLNR"
+      ],
+      "representativeFor": [
+        "126710BLNR"
+      ],
+      "variant": "126710BLNR — 2024 steel GMT-Master II with blue and black bezel on Oyster",
+      "category": "movement",
+      "title": "Calibre 3285 in the opened case",
+      "caption": "In-case view of the automatic rotor, balance and 3285 bridge marking.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/2/6/rolex-gmt-master-ii-black-blue-batman-bezel-steel-mens-watch-126710-box-card-77118_72924.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-gmt-master-ii-black-blue-batman-bezel-steel-mens-watch-126710-box-card-77118/",
+      "credit": "SwissWatchExpo, original specimen 77118",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 77118 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 77118 is a 2024 steel GMT-Master II with blue and black bezel on Oyster. All 13 original gallery images were retrieved and visually inspected. The dated guarantee card and dealer listing identify 126710BLNR. The case engraving shows the numeric stem only. The opened case shows the automatic rotor and the 3285 bridge marking. Coverage is limited to the pictured configuration and exact reference."
+      }
     }
   ]
 }
