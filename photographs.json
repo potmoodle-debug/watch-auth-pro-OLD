@@ -46955,6 +46955,62 @@
         "loadedAt": "2026-12-14",
         "evidence": "SwissWatchExpo specimen 77118 is a 2024 steel GMT-Master II with blue and black bezel on Oyster. All 13 original gallery images were retrieved and visually inspected. The dated guarantee card and dealer listing identify 126710BLNR. The case engraving shows the numeric stem only. The opened case shows the automatic rotor and the 3285 bridge marking. Coverage is limited to the pictured configuration and exact reference."
       }
+    },
+    {
+      "id": "rolex-116900-swe62394-movement",
+      "brand": "ROLEX",
+      "references": [
+        "116900"
+      ],
+      "representativeFor": [
+        "116900"
+      ],
+      "variant": "116900 — 2021 steel Air-King 40 with green seconds hand",
+      "category": "movement",
+      "title": "Calibre 3131 in the opened case",
+      "caption": "Automatic rotor and red reversing wheels in the 116900. SwissWatchExpo identifies calibre 3131.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/6/7/rolex-oyster-perpetual-air-king-green-hand-steel-mens-watch-116900-box-card-62394_c3aa5.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-green-hand-steel-mens-watch-116900-box-card-62394/",
+      "credit": "SwissWatchExpo, original specimen 62394",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 62394 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 62394, 2021 steel Air-King 40 with green seconds hand. All 13 gallery photographs inspected. The case engraving matches the listed reference 116900. The opened case shows the movement identified by the dealer as calibre 3131. Limited to this exact reference and pictured configuration."
+      }
+    },
+    {
+      "id": "rolex-224270-swe69389-movement",
+      "brand": "ROLEX",
+      "references": [
+        "224270"
+      ],
+      "representativeFor": [
+        "224270"
+      ],
+      "variant": "224270 — 2023 steel Explorer 40 with black 3/6/9 dial",
+      "category": "movement",
+      "title": "Calibre 3230 in the opened case",
+      "caption": "Automatic rotor and balance in the 224270. SwissWatchExpo identifies calibre 3230.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/31/rolex-explorer-i-40mm-black-dial-steel-mens-watch-224270-69389_8de53.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-i-40mm-black-dial-steel-mens-watch-224270-69389/",
+      "credit": "SwissWatchExpo, original specimen 69389",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 69389 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 69389, 2023 steel Explorer 40 with black 3/6/9 dial. All 12 gallery photographs inspected. The case engraving matches the listed reference 224270. The opened case shows the movement identified by the dealer as calibre 3230. Limited to this exact reference and pictured configuration."
+      }
     }
   ]
 }
