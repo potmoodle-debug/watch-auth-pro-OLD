@@ -46843,6 +46843,62 @@
         "loadedAt": "2026-12-14",
         "evidence": "SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. Rear view shows the Oyster links and exterior of the closed clasp. Interior markings and clasp codes are outside this coverage."
       }
+    },
+    {
+      "id": "rolex-124060-swe60293-movement",
+      "brand": "ROLEX",
+      "references": [
+        "124060"
+      ],
+      "representativeFor": [
+        "124060"
+      ],
+      "variant": "124060 — 2022 steel Submariner 41 with black no-date dial and Oyster bracelet",
+      "category": "movement",
+      "title": "Calibre 3230 in the opened case",
+      "caption": "In-case view of the automatic rotor, balance and 3230 bridge marking.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/20/rolex-submariner-non-date-ceramic-bezel-steel-mens-watch-124060-box-card-60293_4a6b1.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-submariner-non-date-ceramic-bezel-steel-mens-watch-124060-box-card-60293/",
+      "credit": "SwissWatchExpo, original specimen 60293",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 60293 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 60293 is a 2022 steel Submariner 41 with black no-date dial and Oyster bracelet. The original gallery was retrieved and visually inspected. The case engraving and dated guarantee card show 124060. The opened case shows the 3230 bridge engraving, balance and automatic rotor. The 3230 movement photographs for the two dealer specimens 60293 and 47081 show distinct case and movement details. Coverage applies to this photographed specimen and exact case reference."
+      }
+    },
+    {
+      "id": "rolex-124270-swe47081-movement",
+      "brand": "ROLEX",
+      "references": [
+        "124270"
+      ],
+      "representativeFor": [
+        "124270"
+      ],
+      "variant": "124270 — 2021 steel Explorer 36 with black 3/6/9 dial and Oyster bracelet",
+      "category": "movement",
+      "title": "Calibre 3230 in the opened case",
+      "caption": "In-case view of the automatic rotor, balance and 3230 bridge marking.",
+      "image": "https://cdn.swisswatchexpo.com/productphotos/10/21/rolex-explorer-i-black-dial-stainless-steel-mens-watch-124270-box-card-47081_7353d.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/rolex-explorer-i-black-dial-stainless-steel-mens-watch-124270-box-card-47081/",
+      "credit": "SwissWatchExpo, original specimen 47081",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 47081 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 47081 is a 2021 steel Explorer 36 with black 3/6/9 dial and Oyster bracelet. The original gallery was retrieved and visually inspected. The case engraving and dated guarantee card show 124270. The opened case shows the 3230 bridge engraving, balance and automatic rotor. The 3230 movement photographs for the two dealer specimens 60293 and 47081 show distinct case and movement details. Coverage applies to this photographed specimen and exact case reference."
+      }
     }
   ]
 }
