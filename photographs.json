@@ -54564,6 +54564,905 @@
         "loadedAt": "2026-12-14",
         "evidence": "SwissWatchExpo specimen 47658, Steel Seamaster Diver 300M 42. Green wave dial. Green rubber strap. All 10 gallery photographs inspected. Dealer lists exact reference 210.32.42.20.10.001. The dealer documents calibre 8800 and shows the movement through the display back. Rear view of the closed clasp exterior. Interior codes are unverified. Only this full reference and band configuration are covered. Specimen year unverified."
       }
+    },
+    {
+      "id": "omega-21530442103001-swe31612-front",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.44.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.44.21.03.001"
+      ],
+      "variant": "215.30.44.21.03.001 — Steel Planet Ocean 600M · Blue dial and bezel",
+      "category": "front",
+      "title": "Blue dial and bezel",
+      "caption": "Front view of the Steel Planet Ocean 600M.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/1/29/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612_680dce1a38.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612/",
+      "credit": "SwissWatchExpo, original specimen 31612",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 31612 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 31612, Steel Planet Ocean 600M. Blue dial and bezel. Steel bracelet. All 9 gallery photographs inspected. Dealer lists exact reference 215.30.44.21.03.001. The display back shows calibre 8900. Front view of the Steel Planet Ocean 600M. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21530442103001-swe31612-movement",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.44.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.44.21.03.001"
+      ],
+      "variant": "215.30.44.21.03.001 — Steel Planet Ocean 600M · Blue dial and bezel",
+      "category": "movement",
+      "title": "Calibre 8900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/1/29/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612_f9af1.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612/",
+      "credit": "SwissWatchExpo, original specimen 31612",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 31612 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 31612, Steel Planet Ocean 600M. Blue dial and bezel. Steel bracelet. All 9 gallery photographs inspected. Dealer lists exact reference 215.30.44.21.03.001. The display back shows calibre 8900. Automatic rotor and bridge layout of the pictured calibre 8900. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21530442103001-swe31612-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.44.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.44.21.03.001"
+      ],
+      "variant": "215.30.44.21.03.001 — Steel Planet Ocean 600M · Blue dial and bezel",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/1/29/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612_f9af1.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612/",
+      "credit": "SwissWatchExpo, original specimen 31612",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 31612 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 31612, Steel Planet Ocean 600M. Blue dial and bezel. Steel bracelet. All 9 gallery photographs inspected. Dealer lists exact reference 215.30.44.21.03.001. The display back shows calibre 8900. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21530442103001-swe31612-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.44.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.44.21.03.001"
+      ],
+      "variant": "215.30.44.21.03.001 — Steel Planet Ocean 600M · Blue dial and bezel",
+      "category": "braceletClasp",
+      "title": "Steel bracelet",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/1/29/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612_1275a.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530442103001-31612/",
+      "credit": "SwissWatchExpo, original specimen 31612",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 31612 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 31612, Steel Planet Ocean 600M. Blue dial and bezel. Steel bracelet. All 9 gallery photographs inspected. Dealer lists exact reference 215.30.44.21.03.001. The display back shows calibre 8900. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21530462103001-swe72845-front",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.46.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.46.21.03.001"
+      ],
+      "variant": "215.30.46.21.03.001 — 2025 O-MEGASTEEL Planet Ocean Ultra Deep · Blue dial and black bezel",
+      "category": "front",
+      "title": "Blue dial and black bezel",
+      "caption": "Front view of the 2025 O-MEGASTEEL Planet Ocean Ultra Deep.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/30/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845_53d39.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845/",
+      "credit": "SwissWatchExpo, original specimen 72845",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 72845 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 72845, 2025 O-MEGASTEEL Planet Ocean Ultra Deep. Blue dial and black bezel. O-MEGASTEEL bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 215.30.46.21.03.001. The dealer lists 8912. The movement is concealed. Front view of the 2025 O-MEGASTEEL Planet Ocean Ultra Deep. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21530462103001-swe72845-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.46.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.46.21.03.001"
+      ],
+      "variant": "215.30.46.21.03.001 — 2025 O-MEGASTEEL Planet Ocean Ultra Deep · Blue dial and black bezel",
+      "category": "caseback",
+      "title": "Solid Ultra Deep caseback",
+      "caption": "Seahorse motif and concentric rings on the closed back.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/30/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845_971e6.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845/",
+      "credit": "SwissWatchExpo, original specimen 72845",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 72845 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 72845, 2025 O-MEGASTEEL Planet Ocean Ultra Deep. Blue dial and black bezel. O-MEGASTEEL bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 215.30.46.21.03.001. The dealer lists 8912. The movement is concealed. Seahorse motif and concentric rings on the closed back. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21530462103001-swe72845-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "215.30.46.21.03.001"
+      ],
+      "representativeFor": [
+        "215.30.46.21.03.001"
+      ],
+      "variant": "215.30.46.21.03.001 — 2025 O-MEGASTEEL Planet Ocean Ultra Deep · Blue dial and black bezel",
+      "category": "braceletClasp",
+      "title": "O-MEGASTEEL bracelet",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/30/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845_c1e64.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-steel-mens-watch-21530462103001-box-card-72845/",
+      "credit": "SwissWatchExpo, original specimen 72845",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 72845 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 72845, 2025 O-MEGASTEEL Planet Ocean Ultra Deep. Blue dial and black bezel. O-MEGASTEEL bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 215.30.46.21.03.001. The dealer lists 8912. The movement is concealed. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21590442199001-swe70969-front",
+      "brand": "OMEGA",
+      "references": [
+        "215.90.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.90.44.21.99.001"
+      ],
+      "variant": "215.90.44.21.99.001 — 2018 titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "front",
+      "title": "Grey dial with orange accents",
+      "caption": "Front view of the 2018 titanium Planet Ocean 600M.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/13/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969_9a651.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969/",
+      "credit": "SwissWatchExpo, original specimen 70969",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 70969 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 70969, 2018 titanium Planet Ocean 600M. Grey dial with orange accents. Titanium bracelet. All 10 gallery photographs inspected. Dealer lists exact reference 215.90.44.21.99.001. The display back shows calibre 8900. Front view of the 2018 titanium Planet Ocean 600M. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21590442199001-swe70969-movement",
+      "brand": "OMEGA",
+      "references": [
+        "215.90.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.90.44.21.99.001"
+      ],
+      "variant": "215.90.44.21.99.001 — 2018 titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "movement",
+      "title": "Calibre 8900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/13/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969_fbb71.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969/",
+      "credit": "SwissWatchExpo, original specimen 70969",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 70969 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 70969, 2018 titanium Planet Ocean 600M. Grey dial with orange accents. Titanium bracelet. All 10 gallery photographs inspected. Dealer lists exact reference 215.90.44.21.99.001. The display back shows calibre 8900. Automatic rotor and bridge layout of the pictured calibre 8900. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21590442199001-swe70969-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "215.90.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.90.44.21.99.001"
+      ],
+      "variant": "215.90.44.21.99.001 — 2018 titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/13/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969_fbb71.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969/",
+      "credit": "SwissWatchExpo, original specimen 70969",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 70969 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 70969, 2018 titanium Planet Ocean 600M. Grey dial with orange accents. Titanium bracelet. All 10 gallery photographs inspected. Dealer lists exact reference 215.90.44.21.99.001. The display back shows calibre 8900. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21590442199001-swe70969-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "215.90.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.90.44.21.99.001"
+      ],
+      "variant": "215.90.44.21.99.001 — 2018 titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "braceletClasp",
+      "title": "Titanium bracelet",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/8/13/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969_7a3fb.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-planet-ocean-co-axial-mens-watch-21590442199001-card-70969/",
+      "credit": "SwissWatchExpo, original specimen 70969",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 70969 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 70969, 2018 titanium Planet Ocean 600M. Grey dial with orange accents. Titanium bracelet. All 10 gallery photographs inspected. Dealer lists exact reference 215.90.44.21.99.001. The display back shows calibre 8900. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21592442199001-swe41274-front",
+      "brand": "OMEGA",
+      "references": [
+        "215.92.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.92.44.21.99.001"
+      ],
+      "variant": "215.92.44.21.99.001 — Titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "front",
+      "title": "Grey dial with orange accents",
+      "caption": "Front view of the Titanium Planet Ocean 600M.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/4/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274_8e6310bba6.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274/",
+      "credit": "SwissWatchExpo, original specimen 41274",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 41274 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 41274, Titanium Planet Ocean 600M. Grey dial with orange accents. Grey and orange rubber strap. All 8 gallery photographs inspected. Dealer lists exact reference 215.92.44.21.99.001. The display back shows calibre 8900. Front view of the Titanium Planet Ocean 600M. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21592442199001-swe41274-movement",
+      "brand": "OMEGA",
+      "references": [
+        "215.92.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.92.44.21.99.001"
+      ],
+      "variant": "215.92.44.21.99.001 — Titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "movement",
+      "title": "Calibre 8900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/4/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274_795a4.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274/",
+      "credit": "SwissWatchExpo, original specimen 41274",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 41274 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 41274, Titanium Planet Ocean 600M. Grey dial with orange accents. Grey and orange rubber strap. All 8 gallery photographs inspected. Dealer lists exact reference 215.92.44.21.99.001. The display back shows calibre 8900. Automatic rotor and bridge layout of the pictured calibre 8900. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21592442199001-swe41274-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "215.92.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.92.44.21.99.001"
+      ],
+      "variant": "215.92.44.21.99.001 — Titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/4/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274_795a4.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274/",
+      "credit": "SwissWatchExpo, original specimen 41274",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 41274 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 41274, Titanium Planet Ocean 600M. Grey dial with orange accents. Grey and orange rubber strap. All 8 gallery photographs inspected. Dealer lists exact reference 215.92.44.21.99.001. The display back shows calibre 8900. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21592442199001-swe41274-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "215.92.44.21.99.001"
+      ],
+      "representativeFor": [
+        "215.92.44.21.99.001"
+      ],
+      "variant": "215.92.44.21.99.001 — Titanium Planet Ocean 600M · Grey dial with orange accents",
+      "category": "braceletClasp",
+      "title": "Grey and orange rubber strap",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/3/4/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274_fd88c.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-planet-ocean-co-axial-titanium-mens-watch-21592442199001-41274/",
+      "credit": "SwissWatchExpo, original specimen 41274",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 41274 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 41274, Titanium Planet Ocean 600M. Grey dial with orange accents. Grey and orange rubber strap. All 8 gallery photographs inspected. Dealer lists exact reference 215.92.44.21.99.001. The display back shows calibre 8900. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-22010382003001-swe56245-front",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.38.20.03.001"
+      ],
+      "representativeFor": [
+        "220.10.38.20.03.001"
+      ],
+      "variant": "220.10.38.20.03.001 — 2022 steel Aqua Terra · Blue teak dial",
+      "category": "front",
+      "title": "Blue teak dial",
+      "caption": "Front view of the 2022 steel Aqua Terra.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/10/24/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245_c98b7e18bf.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245/",
+      "credit": "SwissWatchExpo, original specimen 56245",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 56245 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 56245, 2022 steel Aqua Terra. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.38.20.03.001. The display back shows calibre 8800. Front view of the 2022 steel Aqua Terra. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010382003001-swe56245-movement",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.38.20.03.001"
+      ],
+      "representativeFor": [
+        "220.10.38.20.03.001"
+      ],
+      "variant": "220.10.38.20.03.001 — 2022 steel Aqua Terra · Blue teak dial",
+      "category": "movement",
+      "title": "Calibre 8800 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8800.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/10/24/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245_9cc0f.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245/",
+      "credit": "SwissWatchExpo, original specimen 56245",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 56245 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 56245, 2022 steel Aqua Terra. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.38.20.03.001. The display back shows calibre 8800. Automatic rotor and bridge layout of the pictured calibre 8800. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010382003001-swe56245-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.38.20.03.001"
+      ],
+      "representativeFor": [
+        "220.10.38.20.03.001"
+      ],
+      "variant": "220.10.38.20.03.001 — 2022 steel Aqua Terra · Blue teak dial",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/10/24/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245_9cc0f.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245/",
+      "credit": "SwissWatchExpo, original specimen 56245",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 56245 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 56245, 2022 steel Aqua Terra. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.38.20.03.001. The display back shows calibre 8800. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010382003001-swe56245-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.38.20.03.001"
+      ],
+      "representativeFor": [
+        "220.10.38.20.03.001"
+      ],
+      "variant": "220.10.38.20.03.001 — 2022 steel Aqua Terra · Blue teak dial",
+      "category": "braceletClasp",
+      "title": "Steel bracelet",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/10/24/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245_496ac.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-mens-watch-22010382003001-card-56245/",
+      "credit": "SwissWatchExpo, original specimen 56245",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 56245 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 56245, 2022 steel Aqua Terra. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.38.20.03.001. The display back shows calibre 8800. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010412103001-swe69531-front",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.41.21.03.001"
+      ],
+      "representativeFor": [
+        "220.10.41.21.03.001"
+      ],
+      "variant": "220.10.41.21.03.001 — 2019 steel Aqua Terra 41 · Blue teak dial",
+      "category": "front",
+      "title": "Blue teak dial",
+      "caption": "Front view of the 2019 steel Aqua Terra 41.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/4/10/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531_e823b.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531/",
+      "credit": "SwissWatchExpo, original specimen 69531",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 69531 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 69531, 2019 steel Aqua Terra 41. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.41.21.03.001. The display back shows calibre 8900. Front view of the 2019 steel Aqua Terra 41. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010412103001-swe69531-movement",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.41.21.03.001"
+      ],
+      "representativeFor": [
+        "220.10.41.21.03.001"
+      ],
+      "variant": "220.10.41.21.03.001 — 2019 steel Aqua Terra 41 · Blue teak dial",
+      "category": "movement",
+      "title": "Calibre 8900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/4/10/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531_2c12f.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531/",
+      "credit": "SwissWatchExpo, original specimen 69531",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 69531 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 69531, 2019 steel Aqua Terra 41. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.41.21.03.001. The display back shows calibre 8900. Automatic rotor and bridge layout of the pictured calibre 8900. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010412103001-swe69531-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.41.21.03.001"
+      ],
+      "representativeFor": [
+        "220.10.41.21.03.001"
+      ],
+      "variant": "220.10.41.21.03.001 — 2019 steel Aqua Terra 41 · Blue teak dial",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/4/10/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531_2c12f.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531/",
+      "credit": "SwissWatchExpo, original specimen 69531",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 69531 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 69531, 2019 steel Aqua Terra 41. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.41.21.03.001. The display back shows calibre 8900. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22010412103001-swe69531-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "220.10.41.21.03.001"
+      ],
+      "representativeFor": [
+        "220.10.41.21.03.001"
+      ],
+      "variant": "220.10.41.21.03.001 — 2019 steel Aqua Terra 41 · Blue teak dial",
+      "category": "braceletClasp",
+      "title": "Steel bracelet",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/4/10/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531_c67cd.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-blue-dial-steel-watch-22010412103001-box-card-69531/",
+      "credit": "SwissWatchExpo, original specimen 69531",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 69531 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 69531, 2019 steel Aqua Terra 41. Blue teak dial. Steel bracelet. All 11 gallery photographs inspected. Dealer lists exact reference 220.10.41.21.03.001. The display back shows calibre 8900. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22022412102001-swe54100-front",
+      "brand": "OMEGA",
+      "references": [
+        "220.22.41.21.02.001"
+      ],
+      "representativeFor": [
+        "220.22.41.21.02.001"
+      ],
+      "variant": "220.22.41.21.02.001 — 2019 steel and rose gold Aqua Terra 41 · Silver teak dial with date at six",
+      "category": "front",
+      "title": "Silver teak dial with date at six",
+      "caption": "Front view of the 2019 steel and rose gold Aqua Terra 41.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/7/28/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100_ab24065e71.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100/",
+      "credit": "SwissWatchExpo, original specimen 54100",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 54100 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 54100, 2019 steel and rose gold Aqua Terra 41. Silver teak dial with date at six. Dark rubber strap. All 10 gallery photographs inspected. Dealer lists exact reference 220.22.41.21.02.001. The display back shows calibre 8900. The photo shows the date at six despite the listing text placing it at three. Front view of the 2019 steel and rose gold Aqua Terra 41. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22022412102001-swe54100-movement",
+      "brand": "OMEGA",
+      "references": [
+        "220.22.41.21.02.001"
+      ],
+      "representativeFor": [
+        "220.22.41.21.02.001"
+      ],
+      "variant": "220.22.41.21.02.001 — 2019 steel and rose gold Aqua Terra 41 · Silver teak dial with date at six",
+      "category": "movement",
+      "title": "Calibre 8900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 8900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/7/28/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100_96bd9.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100/",
+      "credit": "SwissWatchExpo, original specimen 54100",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 54100 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 54100, 2019 steel and rose gold Aqua Terra 41. Silver teak dial with date at six. Dark rubber strap. All 10 gallery photographs inspected. Dealer lists exact reference 220.22.41.21.02.001. The display back shows calibre 8900. The photo shows the date at six despite the listing text placing it at three. Automatic rotor and bridge layout of the pictured calibre 8900. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22022412102001-swe54100-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "220.22.41.21.02.001"
+      ],
+      "representativeFor": [
+        "220.22.41.21.02.001"
+      ],
+      "variant": "220.22.41.21.02.001 — 2019 steel and rose gold Aqua Terra 41 · Silver teak dial with date at six",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/7/28/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100_96bd9.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100/",
+      "credit": "SwissWatchExpo, original specimen 54100",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 54100 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 54100, 2019 steel and rose gold Aqua Terra 41. Silver teak dial with date at six. Dark rubber strap. All 10 gallery photographs inspected. Dealer lists exact reference 220.22.41.21.02.001. The display back shows calibre 8900. The photo shows the date at six despite the listing text placing it at three. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-22022412102001-swe54100-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "220.22.41.21.02.001"
+      ],
+      "representativeFor": [
+        "220.22.41.21.02.001"
+      ],
+      "variant": "220.22.41.21.02.001 — 2019 steel and rose gold Aqua Terra 41 · Silver teak dial with date at six",
+      "category": "braceletClasp",
+      "title": "Dark rubber strap",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/7/28/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100_e9af3.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-aqua-terra-steel-rose-gold-watch-22022412102001-box-card-54100/",
+      "credit": "SwissWatchExpo, original specimen 54100",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 54100 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 54100, 2019 steel and rose gold Aqua Terra 41. Silver teak dial with date at six. Dark rubber strap. All 10 gallery photographs inspected. Dealer lists exact reference 220.22.41.21.02.001. The display back shows calibre 8900. The photo shows the date at six despite the listing text placing it at three. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Year as listed."
+      }
+    },
+    {
+      "id": "omega-21032445101001-swe65528-front",
+      "brand": "OMEGA",
+      "references": [
+        "210.32.44.51.01.001"
+      ],
+      "representativeFor": [
+        "210.32.44.51.01.001"
+      ],
+      "variant": "210.32.44.51.01.001 — Steel Diver 300M chronograph · Black wave dial and twin registers",
+      "category": "front",
+      "title": "Black wave dial and twin registers",
+      "caption": "Front view of the Steel Diver 300M chronograph.",
+      "depictsMovement": false,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/12/10/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528_24a63.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528/",
+      "credit": "SwissWatchExpo, original specimen 65528",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 65528 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 65528, Steel Diver 300M chronograph. Black wave dial and twin registers. Black rubber strap. All 12 gallery photographs inspected. Dealer lists exact reference 210.32.44.51.01.001. The display back shows calibre 9900. Front view of the Steel Diver 300M chronograph. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21032445101001-swe65528-movement",
+      "brand": "OMEGA",
+      "references": [
+        "210.32.44.51.01.001"
+      ],
+      "representativeFor": [
+        "210.32.44.51.01.001"
+      ],
+      "variant": "210.32.44.51.01.001 — Steel Diver 300M chronograph · Black wave dial and twin registers",
+      "category": "movement",
+      "title": "Calibre 9900 through the display back",
+      "caption": "Automatic rotor and bridge layout of the pictured calibre 9900.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/12/10/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528_06061.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528/",
+      "credit": "SwissWatchExpo, original specimen 65528",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 65528 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 65528, Steel Diver 300M chronograph. Black wave dial and twin registers. Black rubber strap. All 12 gallery photographs inspected. Dealer lists exact reference 210.32.44.51.01.001. The display back shows calibre 9900. Automatic rotor and bridge layout of the pictured calibre 9900. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21032445101001-swe65528-caseback",
+      "brand": "OMEGA",
+      "references": [
+        "210.32.44.51.01.001"
+      ],
+      "representativeFor": [
+        "210.32.44.51.01.001"
+      ],
+      "variant": "210.32.44.51.01.001 — Steel Diver 300M chronograph · Black wave dial and twin registers",
+      "category": "caseback",
+      "title": "Display back",
+      "caption": "Sapphire window showing the automatic rotor.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/12/10/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528_06061.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528/",
+      "credit": "SwissWatchExpo, original specimen 65528",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 65528 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 65528, Steel Diver 300M chronograph. Black wave dial and twin registers. Black rubber strap. All 12 gallery photographs inspected. Dealer lists exact reference 210.32.44.51.01.001. The display back shows calibre 9900. Sapphire window showing the automatic rotor. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
+    },
+    {
+      "id": "omega-21032445101001-swe65528-braceletclasp",
+      "brand": "OMEGA",
+      "references": [
+        "210.32.44.51.01.001"
+      ],
+      "representativeFor": [
+        "210.32.44.51.01.001"
+      ],
+      "variant": "210.32.44.51.01.001 — Steel Diver 300M chronograph · Black wave dial and twin registers",
+      "category": "braceletClasp",
+      "title": "Black rubber strap",
+      "caption": "Rear view of the fitted band and fastening. Interior codes are unverified.",
+      "depictsMovement": true,
+      "image": "https://cdn.swisswatchexpo.com/productphotos/12/10/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528_b5afb.jpg",
+      "source": "https://www.swisswatchexpo.com/watches/omega-seamaster-diver-master-chronometer-watch-21032445101001-box-card-65528/",
+      "credit": "SwissWatchExpo, original specimen 65528",
+      "mediaKind": "photograph",
+      "origin": "Original SwissWatchExpo specimen 65528 and gallery",
+      "review": {
+        "status": "verified",
+        "visualInspected": true,
+        "referenceVerified": true,
+        "executionVerified": true,
+        "inspectedAt": "2026-12-14",
+        "loadedAt": "2026-12-14",
+        "evidence": "SwissWatchExpo specimen 65528, Steel Diver 300M chronograph. Black wave dial and twin registers. Black rubber strap. All 12 gallery photographs inspected. Dealer lists exact reference 210.32.44.51.01.001. The display back shows calibre 9900. Rear view of the fitted band and fastening. Interior codes are unverified. Only this full reference and band configuration are covered. Specimen year unverified."
+      }
     }
   ]
 }
