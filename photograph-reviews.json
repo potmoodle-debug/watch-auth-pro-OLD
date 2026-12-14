@@ -1181,9 +1181,9 @@
           "evidence": "Examined https://www.bukowskis.com/en/auctions/671/1067-rolex-datejust-41-slate-dial-ca-2019, lot identification and gallery pixels. Smooth-bezel specimen on Jubilee 62610-Z5D. Auction notes an incorrect certificate was removed; the discarded certificate is not evidence. No catalogue suffix or Oyster variant is inferred. Visually inspected bukowskis-126300-front."
         },
         "movement": {
-          "reviewedAt": "2026-10-08T16:00:53.864369+00:00",
-          "finding": "No verified photograph in inspected source set; further source research remains open.",
-          "evidence": "Examined https://www.bukowskis.com/en/auctions/671/1067-rolex-datejust-41-slate-dial-ca-2019, lot identification and gallery pixels. Smooth-bezel specimen on Jubilee 62610-Z5D. Auction notes an incorrect certificate was removed; the discarded certificate is not evidence. No catalogue suffix or Oyster variant is inferred. Calibre identification in source text does not prove photographed execution; no movement image is published."
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-slate-dial-steel-mens-watch-126300-box-card-64562/ — SwissWatchExpo specimen 64562, 2023 steel Datejust 41 with slate dial and smooth bezel on Oyster. All 13 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126300 and calibre 3235. Automatic rotor and 3235 bridge marking visible in the opened Datejust. Representative of this configuration only. No retail suffix assigned. Earlier review: Examined https://www.bukowskis.com/en/auctions/671/1067-rolex-datejust-41-slate-dial-ca-2019, lot identification and gallery pixels. Smooth-bezel specimen on Jubilee 62610-Z5D. Auction notes an incorrect certificate was removed; the discarded certificate is not evidence. No catalogue suffix or Oyster variant is inferred. Calibre identification in source text does not prove photographed execution; no movement image is published.",
+          "finding": "verified representative specimen"
         },
         "caseback": {
           "reviewedAt": "2026-10-08T16:00:53.864369+00:00",
@@ -7603,9 +7603,9 @@
           "finding": "Verified representative specimen photograph."
         },
         "movement": {
-          "reviewedAt": "2026-10-09T18:57:12.092907+00:00",
-          "evidence": "Loupe This lot 3744: all 25 actual gallery photographs visually inspected. Selected identification, movement, caseback and clasp views inspected at full resolution. Actual guarantee card reads 126200; paired tag reads M126200-0017. Source and gallery show the Wimbledon dial on Jubilee. OYSTER M printed on the tag is not used to override the photographed bracelet configuration. Other dial/bracelet suffixes do not inherit coverage. No opened movement verifies the source 3235 execution. Source: https://loupethis.com/auctions/rolex-datejust-36-126200-wimbledon-dial-jubilee-bracelet",
-          "finding": "No verified category photograph in this inspected source set; further research open."
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-36-blue-dial-domed-bezel-steel-mens-watch-126200-card-60392/ — SwissWatchExpo specimen 60392, 2020 steel Datejust 36 with blue dial and domed bezel on Oyster. All 12 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126200 and calibre 3235. Automatic rotor and 3235 bridge marking visible in the opened Datejust. Representative of this configuration only. No retail suffix assigned. Earlier review: Loupe This lot 3744: all 25 actual gallery photographs visually inspected. Selected identification, movement, caseback and clasp views inspected at full resolution. Actual guarantee card reads 126200; paired tag reads M126200-0017. Source and gallery show the Wimbledon dial on Jubilee. OYSTER M printed on the tag is not used to override the photographed bracelet configuration. Other dial/bracelet suffixes do not inherit coverage. No opened movement verifies the source 3235 execution. Source: https://loupethis.com/auctions/rolex-datejust-36-126200-wimbledon-dial-jubilee-bracelet",
+          "finding": "verified representative specimen"
         },
         "caseback": {
           "reviewedAt": "2026-10-09T18:57:12.092907+00:00",
@@ -13231,6 +13231,32 @@
         "braceletClasp": {
           "reviewedAt": "2026-12-14",
           "evidence": "https://www.swisswatchexpo.com/watches/rolex-oyster-perpetual-air-king-black-dial-steel-mens-watch-126900-box-card-54886/ — SwissWatchExpo identifies specimen 54886 as reference 126900, dated 2022, with a 40 mm steel case, black dial, Oyster bracelet and calibre 3230. The source gallery was downloaded and visually reviewed. Coverage is for this exact case reference and pictured configuration. Rear view shows the Oyster links and exterior of the closed clasp. Interior markings and clasp codes are outside this coverage.",
+          "finding": "verified representative specimen"
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126331",
+      "categories": {
+        "movement": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-everose-gold-chocolate-dial-watch-126331-box-card-43923/ — SwissWatchExpo specimen 43923, 2018 steel and Everose Datejust 41 with chocolate dial and fluted bezel on Oyster. All 13 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126331 and calibre 3235. Automatic rotor and 3235 bridge marking visible in the opened Datejust. Representative of this configuration only. No retail suffix assigned.",
+          "finding": "verified representative specimen"
+        },
+        "front": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-everose-gold-chocolate-dial-watch-126331-box-card-43923/ — SwissWatchExpo specimen 43923, 2018 steel and Everose Datejust 41 with chocolate dial and fluted bezel on Oyster. All 13 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126331 and calibre 3235. Baton indices, magnified date and two-tone Oyster bracelet. Representative of this configuration only. No retail suffix assigned.",
+          "finding": "verified representative specimen"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-everose-gold-chocolate-dial-watch-126331-box-card-43923/ — SwissWatchExpo specimen 43923, 2018 steel and Everose Datejust 41 with chocolate dial and fluted bezel on Oyster. All 13 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126331 and calibre 3235. Rear view of the closed solid caseback. Representative of this configuration only. No retail suffix assigned.",
+          "finding": "verified representative specimen"
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://www.swisswatchexpo.com/watches/rolex-datejust-41-steel-everose-gold-chocolate-dial-watch-126331-box-card-43923/ — SwissWatchExpo specimen 43923, 2018 steel and Everose Datejust 41 with chocolate dial and fluted bezel on Oyster. All 13 gallery photographs inspected, including case macro and opened movement. Dealer identifies reference 126331 and calibre 3235. Closed clasp exterior and rose gold centre links. Interior codes are unverified. Representative of this configuration only. No retail suffix assigned.",
           "finding": "verified representative specimen"
         }
       }
