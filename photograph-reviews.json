@@ -3,6 +3,58 @@
   "identifierReviews": [
     {
       "brand": "ROLEX",
+      "reference": "126680",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — 2026 Yacht-Master II in Oystersteel, white regatta dial and blue bezel; documented automatic calibre 4162. Ten current-generation source photos downloaded and visually reviewed in a contact sheet. Matching material, white regatta dial, blue bezel and new-generation pushers visible. Maker specifications: https://www.rolex.com/watches/yacht-master-ii/m126680-0001",
+          "finding": "Verified matching front photograph"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. No caseback view verified.",
+          "finding": "No caseback view verified."
+        },
+        "movement": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. No opened movement tied to this specimen in the reviewed photographs.",
+          "finding": "No opened movement tied to this specimen in the reviewed photographs."
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. Links visible from the front; clasp remains unverified.",
+          "finding": "Links visible from the front; clasp remains unverified."
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
+      "reference": "126688",
+      "categories": {
+        "front": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — 2026 Yacht-Master II in 18 ct yellow gold, white regatta dial and blue bezel; documented automatic calibre 4162. Ten current-generation source photos downloaded and visually reviewed in a contact sheet. Matching material, white regatta dial, blue bezel and new-generation pushers visible. Maker specifications: https://www.rolex.com/watches/yacht-master-ii/m126688-0001",
+          "finding": "Verified matching front photograph"
+        },
+        "caseback": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. No caseback view verified.",
+          "finding": "No caseback view verified."
+        },
+        "movement": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. No opened movement tied to this specimen in the reviewed photographs.",
+          "finding": "No opened movement tied to this specimen in the reviewed photographs."
+        },
+        "braceletClasp": {
+          "reviewedAt": "2026-12-14",
+          "evidence": "https://monochrome-watches.com/2026-rolex-yacht-master-ii-126680-126688-regatta-instrument-reimagined-review-price/ — Ten current-generation source photos downloaded and visually reviewed in a contact sheet. Links visible from the front; clasp remains unverified.",
+          "finding": "Links visible from the front; clasp remains unverified."
+        }
+      }
+    },
+    {
+      "brand": "ROLEX",
       "reference": "126655",
       "categories": {
         "front": {
