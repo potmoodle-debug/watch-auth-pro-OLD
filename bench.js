@@ -94,7 +94,7 @@ function collect(){
 }
 function generate(force=false){if(noteDirty&&!force)return;$('note').value=finalNote(collect());noteDirty=false;}
 function autosave(){if(saved)return;try{localStorage.setItem('benchauth.draft',JSON.stringify({inspectionId,values:Object.fromEntries(inputIds.map(x=>[x,$(x).value])),conditions:selectedConditions(),components:componentNames.map((_,i)=>$('component'+i).value),note:$('note').value,noteDirty,pending,pendingResearch,movementTypeManual}));}catch{status('Draft recovery is unavailable in this browser. Save the inspection before closing.',true);}}
-function lockBench(lock){document.querySelectorAll('#bench input,#bench select,#bench textarea,#lookup,#regenerate,#suggestCalibre,.sample,[data-brand-choice]').forEach(el=>el.disabled=lock);$('saveTeamNote').disabled=lock;$('queueReference').disabled=lock;$('registerCounterfeit').disabled=lock;}
+function lockBench(lock){document.querySelectorAll('#bench input,#bench select,#bench textarea,#lookup,#regenerate,#suggestCalibre,.sample,[data-brand-choice]').forEach(el=>el.disabled=lock);$('saveTeamNote').disabled=lock;$('queueReference').disabled=lock;$('quickReplica').disabled=$('registerCounterfeit').disabled=lock;}
 async function reset(){
  if(!saved&&!(await confirmMissingClasp()))return false;
  if(!saved&&(pending||$('comments').value||$('calibre').value||selectedConditions().length||noteDirty)&&!confirm('Start the next watch and discard this unsaved draft?'))return false;
@@ -347,7 +347,45 @@ bind('regenerate',()=>{generate(true);autosave();});bind('complete',complete);
 bind('copyNote',async()=>{if(!(await confirmMissingClasp('copy')))return;generate();try{await navigator.clipboard.writeText($('note').value);status('Note copied.');}catch{$('note').focus();$('note').select();status('Select the note and press Ctrl+C.',true);}});
 bind('saveTeamNote',async()=>{requireTeam();if(!identity)throw new Error('Load the current reference first.');const note=$('teamNote').value.trim();if(!note)throw new Error('Enter one useful observation.');const key=JSON.stringify({...identity,note});let cached;try{cached=JSON.parse(localStorage.getItem('benchauth.pending-note'));}catch{}const id=cached?.key===key?cached.id:crypto.randomUUID();localStorage.setItem('benchauth.pending-note',JSON.stringify({key,id}));await cloud.insert('bench_notes',{id,...identity,note,author:user.id},{query:'on_conflict=id',prefer:'resolution=ignore-duplicates,return=representation'});localStorage.removeItem('benchauth.pending-note');$('teamNote').value='';await lookup();status('Observation saved for the team, labelled unverified.');});
 bind('queueReference',()=>{if(!identity)throw new Error('Load the current reference first.');showEntry('Research this reference','Describe what is missing or needs checking.',async(text)=>{await cloud.insert('research_queue',{...identity,question:text,author:user.id},{query:'on_conflict=brand,reference',prefer:'resolution=ignore-duplicates,return=representation'});status('Reference is in the shared research queue.');},'Missing or uncertain reference / movement information.');});
-bind('registerCounterfeit',()=>{if(!identity)throw new Error('Load the current reference first.');const watch={...identity,serial:normalize($('serial').value)};showEntry('Replica / user reported — new report','Record the physical indicators. Save this report, then attach replica photos. This remains an unreviewed team observation.',async(text,evidence)=>{const record={id:entryId,...watch,indicators:text,evidence_url:evidence||null,author:user.id,status:'unreviewed'};await cloud.insert('counterfeit_register',record,{query:'on_conflict=id',prefer:'resolution=ignore-duplicates,return=representation'});await lookup();status('Replica report saved as unreviewed. Add photos now or from the Counterfeit register.');replicaGallery.open(record);},$('issue').value,true);});
+let reportDraft=null,reportBusy=false;
+function startReplica(){
+ const watch=identityKey();
+ for(const field of ['brand','reference'])if(!watch[field]){
+  $(field).focus();alert('Enter the '+(field==='brand'?'brand':'reference or model')+' before registering a replica.');return;
+ }
+ requireTeam();
+ reportDraft={id:crypto.randomUUID(),...watch,serial:normalize($('serial').value),author:user.id,status:'unreviewed'};
+ $('reportForm').reset();
+ $('reportWatch').textContent=['brand','reference','serial'].map(id=>$(id).value.trim()).filter(Boolean).join(' · ');
+ $('reportReason').value=$('issue').value.trim();
+ $('reportLink').parentElement.open=false;
+ $('reportError').textContent='';
+ $('reportDialog').showModal();
+ $('reportReason').focus();
+}
+bind('quickReplica',startReplica);
+bind('registerCounterfeit',startReplica);
+$('reportCancel').onclick=()=>$('reportDialog').close();
+$('reportDialog').oncancel=e=>{if(reportBusy)e.preventDefault();};
+$('reportForm').onsubmit=async e=>{
+ e.preventDefault();
+ if(reportBusy)return;
+ const indicators=$('reportReason').value.trim() || 'No observations recorded.';
+ const photos=e.submitter===$('reportPhotos');
+ const record={...reportDraft,indicators,evidence_url:$('reportLink').value.trim()||null};
+ const controls=Array.from(e.currentTarget.elements);
+ reportBusy=true;controls.forEach(el=>el.disabled=true);
+ $('reportError').textContent='Saving…';
+ try{
+  if(user?.id!==record.author||!member)throw new Error('Sign in again and reopen the report.');
+  await cloud.insert('counterfeit_register',record,{query:'on_conflict=id',prefer:'resolution=ignore-duplicates,return=representation'});
+ }catch(err){$('reportError').textContent=err.message;return;}
+ finally{reportBusy=false;controls.forEach(el=>el.disabled=false);}
+ $('reportDialog').close();
+ status('Replica report saved for review. Your inspection is still open.');
+ if(photos)replicaGallery.open(record);
+ lookup().catch(()=>status('Replica report saved. Refresh Watch information to see the warning.'));
+};
 bind('addRma',()=>{requireTeam();$('rmaDialog').showModal();});
 function getWorkday(){try{const p=JSON.parse(localStorage.getItem('benchauth.workday.'+(user?.id||'guest')));if(p){workdayBlocks(p);return p;}}catch{}return structuredClone(defaultWorkday);}
 function addBreakRow(value={start:'',end:''}){const row=document.createElement('div');row.className='workday-break fields';for(const key of ['start','end']){const label=document.createElement('label');label.textContent=key==='start'?'Break start':'Break finish';const input=document.createElement('input');input.type='time';input.required=true;input.dataset.breakTime=key;input.value=value[key];label.append(input);row.append(label);}const remove=document.createElement('button');remove.type='button';remove.className='secondary';remove.textContent='Remove break';remove.addEventListener('click',()=>row.remove());row.append(remove);$('workdayBreaks').append(row);}
